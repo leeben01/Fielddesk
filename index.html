@@ -11114,8 +11114,17 @@ function openZoneXlsxImport(){
   openM('zonexlsx');
 }
 
+// v43: zone identity — "3", "Zone 3", "Z03", "zone3" are the same zone; names without a number compare as text
+function _zoneIdKey(name){ var m=String(name||'').match(/(\d+)/); return m?'#'+(+m[1]):String(name||'').trim().toLowerCase(); }
+function _findSameZone(f,zoneName){ var k=_zoneIdKey(zoneName); return (f.vrtZoneDefs||[]).find(function(d){ return _zoneIdKey(d.name)===k; })||null; }
+function zxSetAll(mode){
+  (_pendingZoneRows||[]).forEach(function(r){ if(!r.exist) return; var el=document.getElementById('zxact-'+r.id); if(!el) return;
+    if(mode==='skip') el.value='skip'; else if(mode==='update'&&[...el.options].some(function(o){return o.value==='update';})) el.value='update'; });
+}
+var _pendingZoneFile='';
 function handleZoneXlsx(e){
   var file=e.target.files[0]; if(!file)return;
+  _pendingZoneFile=file.name; try{ e.target.value=''; }catch(_e){}  // so the same file can be picked again
   var res=document.getElementById('zonexlsx-result');
   res.innerHTML='<span class="spinner"></span>';
   var reader=new FileReader();
@@ -11174,7 +11183,7 @@ function handleZoneXlsx(e){
         return k?row[k]:'';
       };
 
-      var matched=[], unmatched=[];
+      var matched=[], unmatched=[], _seenZx={};
       var now=Date.now();
 
       data.forEach(function(row){
@@ -11214,7 +11223,12 @@ function handleZoneXlsx(e){
           matchedFieldName:matchedField?matchedField.name:'',
           matchedGrower:matchedField?(S.growers.find(function(g){return g.id===matchedField.growerId;})||{}).name:''
         };
-        if(matchedField) matched.push(entry); else unmatched.push(entry);
+        if(matchedField){
+          entry.exist=_findSameZone(matchedField,zoneName);
+          var dk=matchedField.id+'|'+_zoneIdKey(zoneName);
+          entry.dupInFile=!!_seenZx[dk]; _seenZx[dk]=1;
+          matched.push(entry);
+        } else unmatched.push(entry);
       });
 
       _pendingZoneRows=matched.concat(unmatched);
@@ -11222,20 +11236,37 @@ function handleZoneXlsx(e){
       // Build preview table
       var html='';
       if(matched.length){
+        var nNew=matched.filter(function(r){return !r.exist&&!r.dupInFile;}).length;
+        var nSame=matched.filter(function(r){return r.exist&&Math.abs((+r.exist.acres||0)-r.acres)<0.5;}).length;
+        var nDiff=matched.filter(function(r){return r.exist&&Math.abs((+r.exist.acres||0)-r.acres)>=0.5;}).length;
         html+='<div style="font-weight:700;font-size:12px;margin:10px 0 5px;color:var(--leaf)">✅ '+matched.length+' rows matched to existing fields</div>';
-        html+='<div class="tw"><table class="t"><thead><tr><th>Grower</th><th>Farm</th><th>Field (xlsx)</th><th>→ Matched Field</th><th>Zone</th><th>Acres</th><th>Action</th></tr></thead><tbody>';
+        html+='<div style="font-size:12px;margin-bottom:6px;display:flex;gap:10px;flex-wrap:wrap;align-items:center">'
+          +'<span style="color:var(--leaf)"><b>'+nNew+'</b> new zones</span>'
+          +'<span style="color:var(--muted)"><b>'+nSame+'</b> already on the field (same acres)</span>'
+          +(nDiff?'<span style="color:var(--gold)"><b>'+nDiff+'</b> already on the field, acres differ</span>':'')
+          +((nSame+nDiff)?'<span style="flex:1"></span><button class="btn btn-xs btn-gh" onclick="zxSetAll(\'skip\')">Skip all existing</button>'+(nDiff?'<button class="btn btn-xs btn-gh" onclick="zxSetAll(\'update\')">Update acres on all that differ</button>':''):'')
+          +'</div>';
+        html+='<div style="font-size:11px;color:var(--muted);margin-bottom:6px">Zones already on a field are matched by number ("3", "Zone 3" and "Z03" are the same zone) and are <b>skipped by default</b>, so nothing gets duplicated and your current zone acres stay as they are.</div>';
+        html+='<div class="tw"><table class="t"><thead><tr><th>Grower</th><th>Farm</th><th>Field (xlsx)</th><th>→ Matched Field</th><th>Zone</th><th>Acres</th><th>On field now</th><th>Action</th></tr></thead><tbody>';
         matched.forEach(function(r){
-          html+='<tr>'
+          var _st, _opts, _bg='';
+          if(r.dupInFile){ _st='<span style="color:var(--muted)">listed twice in file</span>'; _opts='<option value="skip">Skip</option>'; }
+          else if(!r.exist){ _st='<span style="color:var(--leaf)">new</span>'; _opts='<option value="apply">Add zone</option><option value="skip">Skip</option>'; _bg='rgba(80,160,32,.06)'; }
+          else {
+            var _d=Math.abs((+r.exist.acres||0)-r.acres)>=0.5;
+            _st=esc(r.exist.name)+' · '+(+r.exist.acres||0).toFixed(1)+' ac'+(_d?' <span style="color:var(--gold)">(file: '+r.acres+')</span>':' ✓');
+            _opts='<option value="skip">Skip — keep what\'s there</option>'+(_d?'<option value="update">Update acres to '+r.acres+'</option>':'');
+            if(_d) _bg='rgba(220,162,40,.07)';
+          }
+          html+='<tr'+(_bg?' style="background:'+_bg+'"':'')+'>'
             +'<td style="font-size:11px">'+esc(r.grower)+'</td>'
             +'<td style="font-size:11px">'+esc(r.farm)+'</td>'
             +'<td style="font-size:11px">'+esc(r.field)+'</td>'
             +'<td style="font-size:11.5px;color:var(--leaf)"><strong>'+esc(r.matchedFieldName)+'</strong></td>'
             +'<td style="font-size:11.5px">'+esc(r.zoneName)+'</td>'
             +'<td style="font-size:11.5px">'+r.acres+'</td>'
-            +'<td><select class="fc" id="zxact-'+r.id+'" style="font-size:10.5px;padding:2px 4px">'
-            +'<option value="apply">Add zone to VRT defs</option>'
-            +'<option value="skip">Skip</option>'
-            +'</select></td>'
+            +'<td style="font-size:11px">'+_st+'</td>'
+            +'<td><select class="fc" id="zxact-'+r.id+'" style="font-size:10.5px;padding:2px 4px">'+_opts+'</select></td>'
             +'</tr>';
         });
         html+='</tbody></table></div>';
@@ -11270,23 +11301,26 @@ function handleZoneXlsx(e){
 }
 
 function applyZoneXlsx(){
-  var applied=0, queued=0, skipped=0;
+  var applied=0, queued=0, skipped=0, updated=0;
+  pushUndo('Import zone acreage');
   var logTs=Date.now();
-  var fileName=(document.getElementById('zonexlsxFile').files[0]||{}).name||'zone-import';
+  var fileName=_pendingZoneFile||'zone-import';
 
   _pendingZoneRows.forEach(function(r){
     if(r.fieldId){
       var actEl=document.getElementById('zxact-'+r.id);
-      var act=actEl?actEl.value:'apply';
+      var act=actEl?actEl.value:(r.exist?'skip':'apply');
       if(act==='skip'){skipped++;return;}
       var f=S.fields.find(function(x){return x.id===r.fieldId;});
       if(!f){skipped++;return;}
-      // Add to vrtZoneDefs
-      if(!f.vrt){f.vrt=true; f.vrtZones=f.vrtZoneDefs?f.vrtZoneDefs.length:1;}
       var defs=f.vrtZoneDefs||(f.vrtZoneDefs=[]);
-      var existsAlready=defs.find(function(d){return d.name.toLowerCase()===r.zoneName.toLowerCase();});
-      if(existsAlready){ existsAlready.acres=r.acres; }
-      else { defs.push({num:defs.length+1,name:r.zoneName,acres:r.acres}); f.vrtZones=defs.length; }
+      var existsAlready=_findSameZone(f,r.zoneName);
+      if(existsAlready){
+        if(act==='update'){ existsAlready.acres=r.acres; updated++; } else skipped++;
+        return;
+      }
+      if(!f.vrt){f.vrt=true;}
+      defs.push({num:defs.length+1,name:r.zoneName,acres:r.acres}); f.vrtZones=defs.length;
       applied++;
     } else {
       // Check if user assigned manually
@@ -11295,11 +11329,11 @@ function applyZoneXlsx(){
       if(assignFid){
         var f2=S.fields.find(function(x){return x.id===assignFid;});
         if(f2){
-          if(!f2.vrt){f2.vrt=true;}
           var defs2=f2.vrtZoneDefs||(f2.vrtZoneDefs=[]);
-          var ex2=defs2.find(function(d){return d.name.toLowerCase()===r.zoneName.toLowerCase();});
-          if(ex2){ex2.acres=r.acres;}
-          else{defs2.push({num:defs2.length+1,name:r.zoneName,acres:r.acres});f2.vrtZones=defs2.length;}
+          var ex2=_findSameZone(f2,r.zoneName);
+          if(ex2){ skipped++; return; }
+          if(!f2.vrt){f2.vrt=true;}
+          defs2.push({num:defs2.length+1,name:r.zoneName,acres:r.acres});f2.vrtZones=defs2.length;
           applied++;
           return;
         }
@@ -11311,11 +11345,11 @@ function applyZoneXlsx(){
   });
 
   // Log the import
-  S.importLog.unshift({id:uid(),ts:logTs,file:fileName,type:'Zone XLSX',rows:_pendingZoneRows.length,applied,queued,skipped});
+  S.importLog.unshift({id:uid(),ts:logTs,file:fileName,type:'Zone XLSX',rows:_pendingZoneRows.length,applied,queued,skipped,updated});
   save();
   closeM('zonexlsx');
   renderTree(); renderPlan();
-  alert('Done: '+applied+' zones applied, '+queued+' queued, '+skipped+' skipped.');
+  alert('Done: '+applied+' new zone'+(applied!==1?'s':'')+' added'+(updated?', '+updated+' acre update'+(updated!==1?'s':''):'')+', '+skipped+' skipped (already on the field or set to skip)'+(queued?', '+queued+' queued':'')+'.');
   _pendingZoneRows=[];
 }
 
@@ -11382,11 +11416,11 @@ function applyQueueRow(rowId){
   if(!fid){alert('Pick a field to assign this zone to.');return;}
   var f=S.fields.find(function(x){return x.id===fid;});
   if(!f)return;
-  if(!f.vrt)f.vrt=true;
   var defs=f.vrtZoneDefs||(f.vrtZoneDefs=[]);
-  var ex=defs.find(function(d){return d.name.toLowerCase()===r.zoneName.toLowerCase();});
-  if(ex){ex.acres=r.acres;}
-  else{defs.push({num:defs.length+1,name:r.zoneName,acres:r.acres});f.vrtZones=defs.length;}
+  var ex=_findSameZone(f,r.zoneName);
+  if(ex){
+    if(Math.abs((+ex.acres||0)-r.acres)>=0.5&&confirm(f.name+' already has '+ex.name+' ('+(+ex.acres||0).toFixed(1)+' ac).\n\nUpdate its acres to '+r.acres+'? Cancel keeps the current acres.')) ex.acres=r.acres;
+  } else { if(!f.vrt)f.vrt=true; defs.push({num:defs.length+1,name:r.zoneName,acres:r.acres});f.vrtZones=defs.length; }
   S.zoneQueue=S.zoneQueue.filter(function(x){return x.id!==rowId;});
   save(); openImportLog();
 }
