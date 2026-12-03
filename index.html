@@ -318,6 +318,59 @@ select.ifc{cursor:pointer;}
 .map-info{font-family:'IBM Plex Mono',monospace;font-size:10px;color:var(--sage);margin-left:auto;}
 
 .map-container{flex:1;display:flex;overflow:hidden;position:relative;}
+/* v43 Fertility */
+#view-fertility{overflow:auto;}
+#fertWrap{padding-bottom:30px}
+.fert-tabs{display:flex;gap:4px;padding:0 18px;border-bottom:1px solid var(--rule);margin-bottom:12px}
+.fert-tabs button{background:none;border:none;border-bottom:2px solid transparent;padding:8px 12px;font-size:12.5px;color:var(--muted);cursor:pointer;font-family:inherit}
+.fert-tabs button.on{color:var(--ink);border-bottom-color:var(--gold);font-weight:600}
+.fert-badge{background:var(--gold);color:var(--soil);border-radius:9px;padding:0 6px;font-size:10px;font-weight:700;margin-left:3px}
+.fert-body{padding:0 18px}
+.fert-card{background:var(--white);border:1px solid var(--rule);border-radius:8px;padding:12px 14px;margin-bottom:12px}
+.fert-card.review{border-color:var(--gold);background:rgba(220,162,40,.05)}
+.fert-ch{font-size:12.5px;font-weight:700;margin-bottom:8px}
+.fert-row{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:flex-end;margin-bottom:8px}
+.fl2{display:flex;flex-direction:column;gap:3px;font-size:10.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.4px}
+.fl2.inl{flex-direction:row;align-items:center;text-transform:none;letter-spacing:0;font-size:11px}
+.fl2 .fc{text-transform:none;letter-spacing:0}
+.fc.fert-sel{width:auto;min-width:120px;max-width:420px;font-size:12px;padding:4px 6px}
+.fc.fert-num{width:70px;font-size:12px;padding:4px 6px}
+.fert-chk{display:flex;align-items:center;gap:6px;font-size:12px;min-width:44px}
+.fert-price{font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:var(--sky);cursor:pointer;white-space:nowrap}
+.fert-plan-list{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.fert-plan-chip{border:1px solid var(--rule);border-radius:8px;padding:7px 11px;cursor:pointer;background:var(--fog);display:flex;flex-direction:column;gap:2px;min-width:170px}
+.fert-plan-chip span{font-size:10.5px;color:var(--muted)}
+.fert-plan-chip.on{border-color:var(--gold);background:rgba(220,162,40,.1)}
+.fert-plan-chip.new{border-style:dashed}
+.fert-empty{padding:30px;text-align:center;color:var(--muted);font-size:13px}
+.fert-totals{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px}
+.fert-totals .stat{background:var(--fog);border:1px solid var(--rule);border-radius:6px;padding:8px 10px;font-size:11.5px;color:var(--muted)}
+.fert-totals .stat span{display:block;font-size:10px;text-transform:uppercase;letter-spacing:.4px}
+.fert-totals .stat b{display:block;font-size:18px;color:var(--ink);font-family:'IBM Plex Mono',monospace}
+.fert-field{border:1px solid var(--rule);border-radius:8px;margin-bottom:8px;background:var(--white)}
+.fert-fh{display:flex;align-items:center;gap:8px;padding:7px 10px;cursor:pointer;background:var(--fog);border-radius:8px 8px 0 0;flex-wrap:wrap}
+.fert-fsub{font-size:11px;color:var(--muted)}
+.fert-fsum{font-size:11.5px;font-family:'IBM Plex Mono',monospace;color:var(--ink)}
+.fert-tbl{border-collapse:collapse;width:100%;font-size:12px}
+.fert-tbl th{font-size:9.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.3px;font-weight:600;padding:5px 5px;border-bottom:1px solid var(--rule);text-align:center;white-space:nowrap}
+.fert-tbl td{padding:3px 5px;border-bottom:1px solid var(--rule2);text-align:center;white-space:nowrap}
+.fert-tbl tr.ftop td{border-top:2px solid var(--rule)}
+.fert-tbl .rate{font-weight:700;font-family:'IBM Plex Mono',monospace}
+.fert-tbl .hp{color:var(--sky)}.fert-tbl .hk{color:#a070d8}
+.fert-tbl .bk{font-size:10.5px;color:var(--muted)}
+.fert-tbl .iss{font-size:10.5px;color:var(--gold);text-align:left;white-space:normal;min-width:90px}
+.fert-tbl .tsrc{font-size:10.5px;color:var(--muted)}
+.fert-tbl .miss{color:var(--gold)}
+.fert-in{width:56px;padding:2px 4px;font-size:12px;border:1px solid var(--rule);border-radius:4px;background:var(--fog);color:var(--ink);text-align:right;font-family:'IBM Plex Mono',monospace}
+.fert-in.wide{width:auto;text-align:left;font-family:inherit}
+.fert-in.empty{border-color:var(--gold)}
+.fert-in:disabled{opacity:.5}
+.fert-hist{display:inline-block;margin-right:6px;white-space:nowrap}
+.fert-hist a{color:var(--muted);text-decoration:none}
+.fert-note{font-size:11px;color:var(--muted);margin-top:8px}
+.fert-grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(420px,1fr));gap:12px}
+.fert-card .eqn{font-family:'IBM Plex Mono',monospace;font-size:11px;background:var(--fog);border:1px solid var(--rule);border-radius:5px;padding:7px 9px;margin-bottom:8px;color:var(--ink)}
+
 .map-seg{display:flex;border:1px solid rgba(255,255,255,.18);border-radius:6px;overflow:hidden;}
 .map-seg button{background:rgba(255,255,255,.05);border:none;border-right:1px solid rgba(255,255,255,.12);color:rgba(255,255,255,.65);padding:5px 11px;font-size:11.5px;cursor:pointer;font-family:'IBM Plex Sans',sans-serif;}
 .map-seg button:last-child{border-right:none;}
@@ -545,6 +598,7 @@ textarea.fc{resize:vertical;min-height:58px;}
     <button class="tn"     id="tn-map"      onclick="setTab('map')">Field Map</button>
     <button class="tn"     id="tn-programs" onclick="setTab('programs')">Programs</button>
     <button class="tn"     id="tn-products" onclick="setTab('products')">Products</button>
+    <button class="tn"     id="tn-fertility" onclick="setTab('fertility')">🧪 Fertility</button>
     <button class="tn"     id="tn-reports"  onclick="setTab('reports')">📊 Reports</button>
     <button class="tn" onclick="openM('help')" title="Help &amp; Shortcuts">? Help</button>
     <button class="tn" id="btn-undo" onclick="undoLast()" title="Undo last action (Ctrl+Z)" style="opacity:.5" disabled>↩ Undo</button>
@@ -585,6 +639,7 @@ textarea.fc{resize:vertical;min-height:58px;}
       <div class="mtab"    data-view="map"      onclick="setView('map',this)">Field Map</div>
       <div class="mtab"    data-view="programs" onclick="setView('programs',this)">Programs</div>
       <div class="mtab"    data-view="products" onclick="setView('products',this)">Products</div>
+      <div class="mtab"    data-view="fertility" onclick="setView('fertility',this)">Fertility</div>
       <div class="mtab"    data-view="reports"  onclick="setView('reports',this)">Reports</div>
       <div class="mtab"    data-view="import"   onclick="setView('import',this)">Import</div>
     </div>
@@ -920,6 +975,12 @@ textarea.fc{resize:vertical;min-height:58px;}
       </div>
     </div>
     <!-- IMPORT -->
+    <!-- FERTILITY (v43) -->
+    <div class="view" id="view-fertility">
+      <div id="fertWrap"></div>
+      <input type="file" id="fertSoilFile" accept=".csv,.xlsx,.xls,.pdf" multiple style="display:none" onchange="fertHandleSoilFile(event)">
+    </div>
+
     <div class="view" id="view-import">
       <div class="vh"><div><div class="vht">Import Data</div><div class="vhs">Shapefiles, spreadsheets, product lists</div></div></div>
       <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px;">
@@ -1460,7 +1521,25 @@ textarea.fc{resize:vertical;min-height:58px;}
   <div class="mf"><button class="btn btn-gh" onclick="closeM('bulkrec')">Cancel</button><button class="btn btn-g" id="br-go" onclick="confirmBulkRecord()">Add</button></div>
 </div></div>
 
+<div class="ov" id="ov-fertimport"><div class="modal" style="max-width:900px;width:96vw">
+  <div class="mh"><div class="mh-t">📥 Import Soil Tests — review</div><button class="mx" onclick="closeM('fertimport')">✕</button></div>
+  <div class="mb">
+    <div id="fi-sum" style="font-size:12.5px;margin-bottom:8px"></div>
+    <div style="font-size:11.5px;color:var(--muted);margin-bottom:8px">Sample ID is read as the zone number. Check the highlighted rows: a single sample or "Sample ID 1" may be a composite, not zone 1. Year is the year the samples were pulled — a fall 2025 test is used for 2026 plans. Anything set to "Decide later", and highlighted rows you leave as-is, go to the review list on the Zones &amp; Soil Tests tab.</div>
+    <div style="max-height:56vh;overflow:auto;border:1px solid var(--rule);border-radius:var(--r)">
+      <table class="br-tbl"><thead><tr><th>Sample</th><th>Acres</th><th>Olsen P</th><th>K</th><th>Year</th><th>Use as</th><th>Check</th></tr></thead><tbody id="fi-body"></tbody></table>
+    </div>
+  </div>
+  <div class="mf"><button class="btn btn-gh" onclick="closeM('fertimport')">Cancel</button><button class="btn btn-g" onclick="fertCommitImport()">Import</button></div>
+</div></div>
+<div class="ov" id="ov-fertpick"><div class="modal" style="max-width:720px;width:94vw">
+  <div class="mh"><div class="mh-t">Fields in this plan</div><button class="mx" onclick="closeM('fertpick')">✕</button></div>
+  <div class="mb" id="fertPickBody"></div>
+  <div class="mf"><button class="btn btn-gh" onclick="closeM('fertpick')">Cancel</button><button class="btn btn-g" onclick="fertConfirmPick()">Use these fields</button></div>
+</div></div>
+
 <!-- ZONE EDIT -->
+
 <div class="ov" id="ov-progsave"><div class="modal" style="max-width:620px;width:95vw">
   <div class="mh"><div class="mh-t">Save Program — Confirm Changes</div><button class="mx" onclick="closeM('progsave')">✕</button></div>
   <div class="mb">
@@ -2234,6 +2313,7 @@ function loadState(){
   _migratePlantings();
   _migrateTwinBinKeys();
   _initSeasonLocks();
+  _fertInit();
 }
 function _migratePlantings(){
   if(S._plantingsMigrated) return;
@@ -2482,7 +2562,7 @@ function seedData(){
 
 // ─── UTILS ───
 function uid(){ return Date.now().toString(36)+Math.random().toString(36).slice(2,7); }
-function esc(s){ return (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+function esc(s){ return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
 
 // ─── Central crop list (alphabetical, Other last) ───
 const CROPS = ["Barley","Canola","Corn","Fallow","Flax","Soybeans","Spring Wheat","Sugarbeet","Sunflower","Wheat","Other"];
@@ -3439,6 +3519,918 @@ function asgnAreaFromPlantings(){
   var aSel=document.getElementById('asgn-area-sel');
   aSel.insertAdjacentHTML('beforeend','<option value="'+ta.id+'">'+esc(ta.name)+' ('+ta.acres+' ac)</option>');
   aSel.value=ta.id; asgnUpdateAcresPreview(fid);
+}
+
+
+// ════════════════════════════════════════════════════════════════════
+//  v43: FERTILITY — VRT P & K planning
+//  Data:
+//    S.fertSettings  equations (P per crop, K table), build defaults, zone targets
+//    S.soilTests     [{id,fieldId,zone:'11'|'composite',year,P,K,...,flag}]
+//    S.zoneData      {fieldId:{zoneKey:{yg:{Crop:bu},target,optOut,outMode,flat}}}
+//    S.fertPlans     [{id,name,season,growerId,fieldIds,years,crops,pMode,...}]
+//  Calc functions (fertCalcZone) touch no DOM.
+// ════════════════════════════════════════════════════════════════════
+var FERT_DEF_SETTINGS={
+  pEq:{ 'Soybeans':{a:1.55,b:0.14,psf:1,remThresh:25,removal:0.8} },
+  kEq:{ name:'Shane Clark 2025', table:[{max:50,k2o:150},{max:100,k2o:135},{max:125,k2o:120},{max:150,k2o:105},{max:175,k2o:90},{max:200,k2o:75},{max:250,k2o:45}], above:0 },
+  build:{ lbppm:18, years:3, eachYear:true },
+  targets:{ '1':14,'2':14,'3':14,'4':9,'5':8,'6':9,'7':11,'8':12,'9':14,'10':14,'11':14,'12':14 },
+  defaultTarget:14,
+  kCreditFromP:true
+};
+function fertSettings(){
+  if(!S.fertSettings) S.fertSettings=JSON.parse(JSON.stringify(FERT_DEF_SETTINGS));
+  var fs=S.fertSettings, d=FERT_DEF_SETTINGS;
+  ['pEq','kEq','build','targets'].forEach(function(k){ if(!fs[k]) fs[k]=JSON.parse(JSON.stringify(d[k])); });
+  if(fs.defaultTarget==null) fs.defaultTarget=d.defaultTarget;
+  if(fs.kCreditFromP==null) fs.kCreditFromP=true;
+  return fs;
+}
+function _fertInit(){
+  S.soilTests=S.soilTests||[];
+  S.zoneData=S.zoneData||{};
+  S.fertPlans=S.fertPlans||[];
+  fertSettings();
+}
+var _fn=function(v){ return (v===''||v==null||v===undefined)?NaN:parseFloat(v); };
+function _fmt0(v,d){ d=d||0; return isFinite(v)?(+v).toLocaleString(undefined,{minimumFractionDigits:d,maximumFractionDigits:d}):'—'; }
+function _money(v){ return isFinite(v)?'$'+(+v).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2}):'—'; }
+function _escS(v){ return esc(v==null?'':String(v)); }
+
+// ── Products: analysis + $/ton from the library ──
+function fertProdAnalysis(p){
+  var a=(p&&p.analysis)||{};
+  return {n:+a.n||0,p:+a.p||0,k:+a.k||0,s:+a.s||0,zn:+a.zn||0};
+}
+function fertProdHasAnalysis(p){ var a=fertProdAnalysis(p); return a.n+a.p+a.k+a.s+a.zn>0; }
+// Library "cost" is per the product's unit. Fertilizer is normally priced per ton;
+// a small number on a per-lb unit is treated as $/lb.
+function fertPricePerTon(p){
+  if(!p) return 0;
+  var c=+p.cost||0, u=(p.unit||'').toLowerCase();
+  if(!c) return 0;
+  if(/ton/.test(u)) return c;
+  if(/^lbs?$/.test(u)||/^lbs?\b/.test(u)&&!/\/ac/.test(u)) return c*2000;
+  if(/lb/.test(u)&&c<5) return c*2000;
+  return c;
+}
+function fertProdLabel(p){ if(!p) return '—'; var a=fertProdAnalysis(p); return p.name+' ('+a.n+'-'+a.p+'-'+a.k+(a.s?'-'+a.s+'S':'')+(a.zn?'-'+a.zn+'Zn':'')+')'; }
+
+// ── Zones of a field (VRT zone defs, or the whole field as one zone) ──
+function fertZones(f){
+  var defs=(f&&f.vrtZoneDefs)||[];
+  if(f&&f.vrt!==false&&defs.length){
+    return defs.map(function(z){ var n=_zoneEffectiveNum(z); return {key:String(n),num:z.num,name:z.name||('Zone '+n),acres:+z.acres||0}; });
+  }
+  return [{key:'whole',num:0,name:'Whole field',acres:f?fAc(f):0}];
+}
+function fertZoneData(fid,key,create){
+  S.zoneData=S.zoneData||{};
+  var fz=S.zoneData[fid]; if(!fz){ if(!create) return {}; fz=S.zoneData[fid]={}; }
+  var zd=fz[key]; if(!zd){ if(!create) return {}; zd=fz[key]={yg:{}}; }
+  if(!zd.yg) zd.yg={};
+  return zd;
+}
+function fertTargetFor(fid,key){
+  var zd=fertZoneData(fid,key); var st=fertSettings();
+  if(zd.target!==undefined&&zd.target!=='') return _fn(zd.target);
+  var t=st.targets&&st.targets[key];
+  return (t!==undefined&&t!=='')?_fn(t):_fn(st.defaultTarget);
+}
+// Crop name aliases so "Wheat" yield goals serve "Spring Wheat" and vice versa
+function _cropKey(c){ c=(c||'').trim(); if(/wheat/i.test(c)) return 'Wheat'; if(/soy/i.test(c)) return 'Soybeans'; if(/corn/i.test(c)) return 'Corn'; return c; }
+function fertYG(fid,key,crop){
+  var zd=fertZoneData(fid,key); var yg=zd.yg||{};
+  if(yg[crop]!==undefined&&yg[crop]!=='') return _fn(yg[crop]);
+  var ck=_cropKey(crop);
+  for(var k in yg){ if(_cropKey(k)===ck&&yg[k]!=='') return _fn(yg[k]); }
+  return NaN;
+}
+function fertPEqFor(crop){
+  var eqs=fertSettings().pEq||{};
+  if(eqs[crop]) return eqs[crop];
+  var ck=_cropKey(crop);
+  for(var k in eqs){ if(_cropKey(k)===ck) return eqs[k]; }
+  return null;
+}
+
+// ── Soil tests ──
+function _stYearNum(t){ return parseInt(t.year,10)||0; }
+function fertLatest(list){
+  return list.slice().sort(function(a,b){ return (_stYearNum(b)-_stYearNum(a))||String(b.date||'').localeCompare(String(a.date||''))||String(b.importedAt||'').localeCompare(String(a.importedAt||'')); })[0]||null;
+}
+// The test that applies to a zone for a crop season: the zone's own test, else the field composite.
+function fertTestFor(fid,key,season){
+  var sn=parseInt(season,10)||9999;
+  var ts=(S.soilTests||[]).filter(function(t){ return t.fieldId===fid&&t.flag!=='unmatched'&&t.flag!=='hold'&&_stYearNum(t)<=sn; });
+  if(key!=='whole'){
+    var z=fertLatest(ts.filter(function(t){return t.zone===key;}));
+    if(z) return {t:z,src:'zone'};
+  }
+  var c=fertLatest(ts.filter(function(t){return t.zone==='composite';}));
+  if(c) return {t:c,src:'composite'};
+  if(key==='whole'){
+    // zoned tests on a field that has no zones: acre-weighted average of the latest year
+    var zs=ts.filter(function(t){return t.zone&&t.zone!=='composite';});
+    if(zs.length){
+      var yr=Math.max.apply(null,zs.map(_stYearNum)); zs=zs.filter(function(t){return _stYearNum(t)===yr;});
+      var w=0,p=0,k=0,pw=0,kw=0;
+      zs.forEach(function(t){ var a=+t.acres||1; if(isFinite(_fn(t.P))){p+=_fn(t.P)*a;pw+=a;} if(isFinite(_fn(t.K))){k+=_fn(t.K)*a;kw+=a;} w+=a; });
+      return {t:{P:pw?Math.round(p/pw*10)/10:'',K:kw?Math.round(k/kw):'',year:yr},src:'average'};
+    }
+  }
+  return null;
+}
+
+// ── The math ──
+function _applyLimits(rate,lim){
+  lim=lim||{};
+  var r=_fn(lim.round)||0;
+  rate=r>0?Math.round(rate/r)*r:Math.round(rate);
+  var mn=_fn(lim.min), mx=_fn(lim.max);
+  if(rate>0&&mn>0&&rate<mn) rate=mn;
+  if(mx>0&&rate>mx) rate=mx;
+  return Math.max(0,rate);
+}
+function fertKNeed(K,kEq){
+  K=_fn(K); if(!isFinite(K)||K<=0) return null;
+  var rows=(kEq.table||[]).filter(function(r){return isFinite(_fn(r.max));}).slice().sort(function(a,b){return _fn(a.max)-_fn(b.max);});
+  for(var i=0;i<rows.length;i++) if(K<=_fn(rows[i].max)) return _fn(rows[i].k2o)||0;
+  return _fn(kEq.above)||0;
+}
+/**
+ * z: {P,K,target,optOut,outMode,flat,yg:[y1,y2,y3]}
+ * o: {years,crops:[c1,c2,c3],pMode:'perYear'|'pct',pPct:[1,x,y],kPct:[1,x,y],
+ *     pOn,kOn,pProd,kProd,pLim,kLim,kCredit, settings}
+ */
+function fertCalcZone(z,o){
+  var st=o.settings||fertSettings(), b=st.build||{};
+  var r={issues:[],P:null,K:null,total:0,cost:0,nutr:{n:0,p:0,k:0,s:0,zn:0}};
+  var pa=fertProdAnalysis(o.pProd), ka=fertProdAnalysis(o.kProd);
+  var add=function(prod,an,rate){
+    ['n','p','k','s','zn'].forEach(function(x){ r.nutr[x]+=rate*an[x]/100; });
+    r.total+=rate; r.cost+=rate/2000*fertPricePerTon(prod);
+  };
+  var years=Math.max(1,Math.min(3,+o.years||1));
+  // Phosphorus
+  if(o.pOn&&o.pProd){
+    if(z.optOut&&z.outMode==='flat'){
+      var fr=Math.max(0,_fn(z.flat)||0);
+      r.P={flat:true,suff:0,build:0,rem:0,need:fr*pa.p/100,rate:fr};
+    } else {
+      var P=_fn(z.P);
+      if(!isFinite(P)) r.issues.push('no Olsen P');
+      else {
+        var suff=0,build=0,rem=0,ok=false;
+        var by=_fn(b.years)||0, lbppm=_fn(b.lbppm)||0, tgt=_fn(z.target);
+        var yearCalc=function(yi){
+          var crop=o.crops[yi], eq=fertPEqFor(crop), yg=_fn(z.yg[yi]);
+          if(!crop){ r.issues.push('no crop set for year '+(yi+1)); return null; }
+          if(!eq){ r.issues.push('no P equation for '+crop); return null; }
+          if(!isFinite(yg)){ r.issues.push('no '+(crop||'')+' YG'); return null; }
+          var s=Math.max(0,(_fn(eq.a)-_fn(eq.b)*P)*yg*(isFinite(_fn(eq.psf))?_fn(eq.psf):1));
+          var rm=(isFinite(_fn(eq.remThresh))&&P<=_fn(eq.remThresh))?yg*(_fn(eq.removal)||0):0;
+          var bl=0;
+          if(!z.optOut&&by>0&&isFinite(tgt)&&(yi===0||b.eachYear)) bl=Math.max(0,(tgt-P)*lbppm/by);
+          return {s:s,rm:rm,bl:bl};
+        };
+        if(o.pMode==='pct'){
+          var y1=yearCalc(0);
+          if(y1){ ok=true; var m=1; for(var yi=1;yi<years;yi++) m+=(_fn(o.pPct[yi])||0)/100;
+            suff=y1.s*m; rem=y1.rm*m; build=y1.bl*(b.eachYear?m:1); }
+        } else {
+          for(var yj=0;yj<years;yj++){ var yc=yearCalc(yj); if(yc){ ok=true; suff+=yc.s; rem+=yc.rm; build+=yc.bl; } }
+        }
+        if(ok){
+          var need=suff+build+rem;
+          var rate=pa.p>0?_applyLimits(need/(pa.p/100),o.pLim):0;
+          r.P={suff:suff,build:build,rem:rem,need:need,rate:rate};
+        }
+      }
+    }
+    if(r.P){ r.P.p2o5=r.P.rate*pa.p/100; add(o.pProd,pa,r.P.rate); }
+  }
+  // Potassium
+  if(o.kOn&&o.kProd){
+    var kn=fertKNeed(z.K,st.kEq);
+    if(kn==null) r.issues.push('no soil K');
+    else {
+      var km=1; for(var yk=1;yk<years;yk++) km+=(_fn(o.kPct[yk])||0)/100;
+      var needK=kn*km;
+      var credit=(st.kCreditFromP&&r.P&&o.pProd&&o.kProd&&o.pProd.id!==o.kProd.id)?r.P.rate*pa.k/100:0;
+      var net=Math.max(0,needK-credit);
+      var krate=ka.k>0?_applyLimits(net/(ka.k/100),o.kLim):0;
+      r.K={need:needK,credit:credit,rate:krate,k2o:krate*ka.k/100};
+      add(o.kProd,ka,krate);
+    }
+  }
+  return r;
+}
+
+// Build the calc input for one field-zone of a plan
+function fertPlanCrops(plan,f){
+  var cs=(plan.crops||[]).slice(0,3);
+  if(!cs[0]||cs[0]==='__field__') cs[0]=getFieldCrop(f.id,plan.season)||'';
+  return cs;
+}
+function fertPlanOpts(plan,f){
+  var prod=function(id){ return id?S.products.find(function(p){return p.id===id;}):null; };
+  return {years:plan.years||1,crops:fertPlanCrops(plan,f),pMode:plan.pMode||'perYear',
+    pPct:[100,plan.pPct2,plan.pPct3],kPct:[100,plan.kPct2,plan.kPct3],
+    pOn:plan.pOn!==false,kOn:plan.kOn!==false,pProd:prod(plan.pProdId),kProd:prod(plan.kProdId),
+    pLim:plan.pLim||{},kLim:plan.kLim||{},settings:fertSettings()};
+}
+function fertCalcField(plan,f){
+  var o=fertPlanOpts(plan,f);
+  var zones=fertZones(f);
+  var rows=zones.map(function(zn){
+    var zd=fertZoneData(f.id,zn.key);
+    var tr=fertTestFor(f.id,zn.key,plan.season);
+    var zi={P:tr?tr.t.P:'',K:tr?tr.t.K:'',target:fertTargetFor(f.id,zn.key),optOut:!!zd.optOut,outMode:zd.outMode||'maintain',flat:zd.flat,
+      yg:o.crops.map(function(c){return c?fertYG(f.id,zn.key,c):NaN;})};
+    var r=fertCalcZone(zi,o);
+    return {zone:zn,zd:zd,test:tr,input:zi,r:r};
+  });
+  var T={ac:0,pLb:0,kLb:0,cost:0,issues:0};
+  rows.forEach(function(x){ var a=x.zone.acres||0; T.ac+=a; T.pLb+=(x.r.P?x.r.P.rate:0)*a; T.kLb+=(x.r.K?x.r.K.rate:0)*a; T.cost+=x.r.cost*a; if(x.r.issues.length) T.issues++; });
+  return {f:f,o:o,rows:rows,T:T};
+}
+
+// ── Soil test import (AgVise CSV / Excel / AgVise PDF reports) ──────
+function _normCode(s){ return String(s||'').toUpperCase().split('_')[0].replace(/[^A-Z0-9]/g,''); }
+function _fieldCode(f){ return _normCode(String(f.name||'').split(/[\s\[\(]/)[0]); }
+function fertMatchField(code,growerId){
+  var c=_normCode(code); if(!c) return {f:null,cands:[]};
+  var pool=S.fields.filter(function(f){return !growerId||f.growerId===growerId;});
+  var exact=pool.filter(function(f){ return _fieldCode(f)===c||_normCode(f.alias)===c; });
+  if(exact.length===1) return {f:exact[0],cands:exact};
+  var pre=pool.filter(function(f){ var fc=_fieldCode(f); return fc&&(fc.slice(0,8)===c.slice(0,8)); });
+  if(exact.length>1) return {f:null,cands:exact};
+  if(pre.length===1) return {f:pre[0],cands:pre};
+  return {f:null,cands:pre};
+}
+var _ST_COLS=[
+  ['grower',/grower/i],['field',/^fld|field ?id|^field\b/i],['fieldName',/field ?name/i],['sample',/sample/i],['acres',/^acres/i],
+  ['P',/^p-?o\b|olsen/i],['bray',/^p-?b\b|bray/i],['K',/^k\b|^k ?ppm|potassium/i],['pH',/^ph\b/i],['OM',/^om\b|organic/i],
+  ['N',/n-?\(n1\+n2\)|^ntot|^n ?tot|nitrate.*24/i],['S1',/^s1\b/i],['S2',/^s2\b/i],['Zn',/^zn\b/i],['Cl',/^cl ?\(tot\)/i],['CEC',/^cec/i],
+  ['ref',/^ref/i],['date',/date/i],['county',/^county/i]];
+function _stMapHeader(hdr){
+  var map={};
+  hdr.forEach(function(h,i){ var s=String(h||'').trim(); if(!s) return;
+    for(var j=0;j<_ST_COLS.length;j++){ var k=_ST_COLS[j][0]; if(map[k]===undefined&&_ST_COLS[j][1].test(s)){ map[k]=i; break; } } });
+  return map;
+}
+function _stRowsFromAoa(aoa,source){
+  var hi=aoa.findIndex(function(r){ var m=_stMapHeader(r||[]); return m.field!==undefined&&(m.P!==undefined||m.K!==undefined); });
+  if(hi<0) throw new Error('Could not find a header row with a field ID and P or K column.');
+  var m=_stMapHeader(aoa[hi]); var out=[];
+  var g=function(r,k){ return m[k]===undefined?'':(r[m[k]]==null?'':String(r[m[k]]).trim()); };
+  for(var i=hi+1;i<aoa.length;i++){
+    var r=aoa[i]||[]; var code=g(r,'field');
+    if(!code) continue;
+    if(/^average/i.test(g(r,'grower'))||/^average/i.test(code)) continue;
+    out.push({source:source,growerName:g(r,'grower'),fldCode:code,fieldName:g(r,'fieldName'),sampleId:m.sample===undefined?null:g(r,'sample'),
+      hasSampleCol:m.sample!==undefined,acres:g(r,'acres'),P:g(r,'P'),bray:g(r,'bray'),K:g(r,'K'),pH:g(r,'pH'),OM:g(r,'OM'),N:g(r,'N'),
+      S:(g(r,'S1')!==''||g(r,'S2')!=='')?String((+g(r,'S1')||0)+(+g(r,'S2')||0)):'',Zn:g(r,'Zn'),Cl:g(r,'Cl'),CEC:g(r,'CEC'),ref:g(r,'ref'),date:g(r,'date')});
+  }
+  return out;
+}
+function _loadPdfJs(){
+  if(window.pdfjsLib) return Promise.resolve(window.pdfjsLib);
+  return new Promise(function(res,rej){
+    var s=document.createElement('script');
+    s.src='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js';
+    s.onload=function(){ try{ window.pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js'; }catch(e){} res(window.pdfjsLib); };
+    s.onerror=function(){ rej(new Error('Could not load the PDF reader (needs internet the first time).')); };
+    document.head.appendChild(s);
+  });
+}
+function _stParseAgvisePage(txt,source){
+  var t=txt.replace(/\s+/g,' ');
+  var m=function(re){ var x=t.match(re); return x?x[1].trim():''; };
+  if(!/Field ID:/.test(t)||!/Olsen|Potassium|Bray/.test(t)) return null;
+  var dr=m(/Date Received:\s+(\d{1,2}\/\d{1,2}\/\d{4})/), ds=m(/Date Sampled:\s+(\d{1,2}\/\d{1,2}\/\d{4})/);
+  var nit=t.match(/Nitrate\s+(\d+)\+?\s*lb\/acre\s+(\d+)\+?\s*lb\/acre\s+(\d+)\+?\s*lb\/acre/);
+  var sul=t.match(/Sulfur\s+(\d+)\+?\s*lb\/acre\s+(\d+)\+?\s*lb\/acre/);
+  var sid=m(/Sample ID:\s+(\S+)\s+County:/);
+  return {source:source,growerName:m(/SUBMITTED FOR:\s+(.+?)\s+SUBMITTED BY:/),fldCode:m(/Field ID:\s+(\S+)/),fieldName:m(/Field Name:\s+(.+?)\s+Sample ID:/),
+    sampleId:/^(County|Section):?$/i.test(sid)?'':sid,hasSampleCol:true,acres:m(/Acres:\s+([\d.]+)/),
+    P:m(/Olsen\s+Phosphorus\s+([\d.]+)\s*ppm/),bray:m(/Bray[^0-9]{0,30}?([\d.]+)\s*ppm/),K:m(/Potassium\s+([\d.]+)\s*ppm/),
+    pH:'',OM:m(/Org\.?\s*Matter\s+([\d.]+)\s*%/),N:nit?nit[3]:'',S:sul?String((+sul[1])+(+sul[2])):'',Zn:m(/Zinc\s+([\d.]+)\s*ppm/),
+    Cl:m(/Chloride\s+(\d+)\+?\s*lb\/acre/),CEC:m(/([\d.]+)\s*meq/),ref:m(/Ref #:\s+(\d+)/),date:ds||dr};
+}
+function _readSoilFile(file){
+  var name=file.name||'file', low=name.toLowerCase();
+  if(low.endsWith('.pdf')){
+    return file.arrayBuffer().then(function(buf){ return _loadPdfJs().then(function(pdfjs){ return pdfjs.getDocument({data:new Uint8Array(buf)}).promise; }); })
+      .then(function(doc){
+        var pages=[]; var chain=Promise.resolve();
+        for(var i=1;i<=doc.numPages;i++)(function(i){ chain=chain.then(function(){ return doc.getPage(i).then(function(pg){ return pg.getTextContent(); }).then(function(tc){ pages.push(tc.items.map(function(x){return x.str;}).join(' ')); }); }); })(i);
+        return chain.then(function(){
+          var rows=pages.map(function(p){return _stParseAgvisePage(p,name);}).filter(Boolean);
+          if(!rows.length) throw new Error('This PDF isn\'t an AgVise soil test report (one sample per page). If it\'s a spreadsheet printed to PDF, import the CSV or Excel file instead.');
+          return rows;
+        });
+      });
+  }
+  return file.arrayBuffer().then(function(buf){
+    var wb=XLSX.read(buf,{type:'array',raw:false});
+    var rows=[];
+    wb.SheetNames.forEach(function(sn){
+      var aoa=XLSX.utils.sheet_to_json(wb.Sheets[sn],{header:1,defval:'',raw:false});
+      try{ rows=rows.concat(_stRowsFromAoa(aoa,name)); }catch(e){ if(wb.SheetNames.length===1) throw e; }
+    });
+    if(!rows.length) throw new Error('No soil test rows found.');
+    return rows;
+  });
+}
+// Decide field + zone for each row; anything uncertain gets an issue for the review step
+function fertResolveImport(rows,growerId){
+  var groups={};
+  rows.forEach(function(r){ var k=_normCode(r.fldCode); (groups[k]=groups[k]||[]).push(r); });
+  Object.keys(groups).forEach(function(k){
+    var g=groups[k]; var mt=fertMatchField(g[0].fldCode,growerId);
+    if(!mt.f&&growerId){ var any=fertMatchField(g[0].fldCode,null); if(any.f) mt=any; }
+    var f=mt.f;
+    var zones=f?fertZones(f).filter(function(z){return z.key!=='whole';}).map(function(z){return z.key;}):[];
+    g.forEach(function(r){
+      r.fieldId=f?f.id:''; r.cands=mt.cands.map(function(c){return c.id;}); r.issue=''; r.choice='';
+      var sid=String(r.sampleId==null?'':r.sampleId).replace(/^0+(?=\d)/,'');
+      var n=parseInt(sid,10);
+      if(!f){ r.issue=mt.cands.length>1?'Several fields match — pick one':'No matching field'; r.choice='review'; return; }
+      if(!r.hasSampleCol||sid===''||isNaN(n)){ r.choice='composite'; return; }
+      var fAcres=fAc(f), ac=_fn(r.acres);
+      if(g.length===1){
+        r.choice='composite';
+        r.issue=(sid==='1'?'Sample ID 1 — zone 1 or a composite?':'Only one sample on this field — zone '+sid+' or a composite?');
+        if(isFinite(ac)&&fAcres&&ac<fAcres*0.7&&zones.indexOf(String(n))>=0){ r.choice=String(n); }
+        return;
+      }
+      if(!zones.length){ r.choice='addzone'; r.issue='Field has no zones yet — create Zone '+n+' from this sample?'; return; }
+      if(zones.indexOf(String(n))>=0){ r.choice=String(n); return; }
+      r.choice='addzone'; r.issue='Zone '+n+' isn\'t on this field ('+zones.map(function(z){return 'Z'+z;}).join(', ')+')';
+    });
+  });
+  return rows;
+}
+var _stImp={rows:[],growerId:'',year:''};
+function fertOpenImport(){
+  var inp=document.getElementById('fertSoilFile'); inp.value=''; inp.click();
+}
+function fertHandleSoilFile(e){
+  var files=[...(e.target.files||[])]; if(!files.length) return;
+  var gid=document.getElementById('fert-grower')?document.getElementById('fert-grower').value:'';
+  fdToast('Reading '+files.length+' file'+(files.length>1?'s':'')+'…');
+  Promise.all(files.map(_readSoilFile)).then(function(lists){
+    var rows=[].concat.apply([],lists);
+    // Default year: from the report date when present, else this fall's season
+    var now=new Date(); var defYr=now.getMonth()>=6?now.getFullYear():now.getFullYear()-1;
+    var m=(files[0].name||'').match(/(?:fall|spring)[\s_-]*(\d{2,4})/i)||(files[0].name||'').match(/(20\d{2})/);
+    if(m){ var y=+m[1]; defYr=y<100?2000+y:y; }
+    rows.forEach(function(r){ var d=String(r.date||'').match(/(\d{4})/); r.year=d?+d[1]:defYr; });
+    _stImp={rows:fertResolveImport(rows,gid),growerId:gid,fileNames:files.map(function(f){return f.name;}).join(', ')};
+    fertRenderImportReview();
+    openM('fertimport');
+  }).catch(function(err){ alert('Soil test import: '+err.message); });
+}
+function _stZoneOptions(r){
+  var f=r.fieldId?S.fields.find(function(x){return x.id===r.fieldId;}):null;
+  var zs=f?fertZones(f).filter(function(z){return z.key!=='whole';}):[];
+  var n=parseInt(r.sampleId,10);
+  var o='<option value="composite"'+(r.choice==='composite'?' selected':'')+'>Composite (whole field)</option>';
+  zs.forEach(function(z){ o+='<option value="'+z.key+'"'+(r.choice===z.key?' selected':'')+'>'+_escS(z.name)+'</option>'; });
+  if(!isNaN(n)&&zs.every(function(z){return z.key!==String(n);})) o+='<option value="addzone"'+(r.choice==='addzone'?' selected':'')+'>＋ Add Zone '+n+' to field</option>';
+  o+='<option value="review"'+(r.choice==='review'?' selected':'')+'>Decide later (save to review list)</option>';
+  o+='<option value="skip"'+(r.choice==='skip'?' selected':'')+'>Skip — don\'t import</option>';
+  return o;
+}
+function _stFieldOptions(r,gid){
+  var pool=S.fields.filter(function(f){return !gid||f.growerId===gid;});
+  if(r.fieldId&&!pool.some(function(f){return f.id===r.fieldId;})) pool=pool.concat(S.fields.filter(function(f){return f.id===r.fieldId;}));
+  pool=pool.slice().sort(function(a,b){ var ac=r.cands.indexOf(a.id)>=0?0:1, bc=r.cands.indexOf(b.id)>=0?0:1; return (ac-bc)||a.name.localeCompare(b.name); });
+  return '<option value="">— pick field —</option>'+pool.map(function(f){return '<option value="'+f.id+'"'+(f.id===r.fieldId?' selected':'')+'>'+_escS(f.name)+'</option>';}).join('');
+}
+function fertRenderImportReview(){
+  var R=_stImp.rows, gid=_stImp.growerId;
+  var issues=R.filter(function(r){return r.issue;}).length;
+  var gname=gid?((S.growers.find(function(g){return g.id===gid;})||{}).name||''):'';
+  document.getElementById('fi-sum').innerHTML='<b>'+R.length+'</b> samples from '+_escS(_stImp.fileNames)+(gname?' · matching fields of <b>'+_escS(gname)+'</b>':' · matching across all growers')
+    +' · '+(issues?'<span style="color:var(--gold)"><b>'+issues+'</b> need a look (highlighted)</span>':'<span style="color:var(--leaf)">everything matched</span>');
+  var groups={}, order=[];
+  R.forEach(function(r,i){ var k=_normCode(r.fldCode); if(!groups[k]){groups[k]=[];order.push(k);} groups[k].push(i); });
+  var h='';
+  order.forEach(function(k){
+    var idx=groups[k], r0=R[idx[0]];
+    var hasIssue=idx.some(function(i){return R[i].issue;});
+    h+='<tr style="background:var(--fog)"><td colspan="8" style="padding:6px 8px"><b>'+_escS(r0.fldCode)+'</b>'+(r0.fieldName?' <span style="color:var(--muted)">'+_escS(r0.fieldName)+'</span>':'')
+      +(r0.growerName?' <span style="color:var(--muted)">· '+_escS(r0.growerName)+'</span>':'')
+      +' &nbsp;→&nbsp; <select class="fc" style="width:auto;display:inline-block;font-size:11.5px;padding:2px 4px" onchange="fertImpSetField(\''+k+'\',this.value)">'+_stFieldOptions(r0,gid)+'</select>'
+      +(idx.length>1&&!idx.every(function(i){return R[i].choice==='composite';})?' <button class="btn btn-xs btn-gh" onclick="fertImpAll(\''+k+'\',\'composite\')" title="These are all composites, not zones">All composite</button>':'')
+      +(hasIssue?' <span style="color:var(--gold);font-size:11px">⚠</span>':'')+'</td></tr>';
+    idx.forEach(function(i){
+      var r=R[i];
+      h+='<tr'+(r.issue?' style="background:rgba(220,162,40,.1)"':'')+'><td style="text-align:center">'+_escS(r.sampleId==null?'—':r.sampleId||'—')+'</td><td>'+_escS(r.acres)+'</td><td><b>'+_escS(r.P)+'</b></td><td><b>'+_escS(r.K)+'</b></td>'
+        +'<td><input class="fc" type="number" style="width:70px;font-size:11.5px;padding:2px 4px" value="'+_escS(r.year)+'" onchange="_stImp.rows['+i+'].year=+this.value"></td>'
+        +'<td><select class="fc" style="font-size:11.5px;padding:2px 4px" onchange="_stImp.rows['+i+'].choice=this.value;_stImp.rows['+i+']._touched=true">'+_stZoneOptions(r)+'</select></td>'
+        +'<td style="font-size:11px;color:var(--gold)">'+_escS(r.issue)+'</td></tr>';
+    });
+  });
+  document.getElementById('fi-body').innerHTML=h;
+}
+function fertImpSetField(k,fid){
+  _stImp.rows.forEach(function(r){ if(_normCode(r.fldCode)===k){ r.fieldId=fid; r.cands=fid?[fid]:[]; r.issue=''; } });
+  var sub=_stImp.rows.filter(function(r){return _normCode(r.fldCode)===k;});
+  // re-run zone resolution for this field only
+  var gid=_stImp.growerId; var tmp=sub.map(function(r){ return Object.assign({},r); });
+  var f=S.fields.find(function(x){return x.id===fid;});
+  if(f){ var c=_fieldCode(f); tmp.forEach(function(t){ t.fldCode=c; }); fertResolveImport(tmp,f.growerId); sub.forEach(function(r,i){ r.choice=tmp[i].choice; r.issue=tmp[i].issue; r.fieldId=fid; }); }
+  else sub.forEach(function(r){ r.choice='review'; r.issue='No matching field'; });
+  fertRenderImportReview();
+}
+function fertImpAll(k,choice){ _stImp.rows.forEach(function(r){ if(_normCode(r.fldCode)===k){ r.choice=choice; r._touched=true; } }); fertRenderImportReview(); }
+function _stToTest(r,zone,flag){
+  return {id:uid(),fieldId:r.fieldId||'',fldCode:r.fldCode,growerName:r.growerName,fieldName:r.fieldName||'',sampleId:r.sampleId==null?'':String(r.sampleId),
+    zone:zone,year:+r.year||'',date:r.date||'',acres:r.acres,P:r.P,bray:r.bray,K:r.K,pH:r.pH,OM:r.OM,N:r.N,S:r.S,Zn:r.Zn,Cl:r.Cl,CEC:r.CEC,ref:r.ref,
+    source:r.source,importedAt:new Date().toISOString(),flag:flag||''};
+}
+function _stAddZoneToField(f,n,acres){
+  f.vrtZoneDefs=f.vrtZoneDefs||[];
+  if(f.vrtZoneDefs.some(function(z){return String(_zoneEffectiveNum(z))===String(n);})) return;
+  f.vrtZoneDefs.push({num:f.vrtZoneDefs.length+1,name:'Zone '+n,acres:+acres||0});
+  f.vrtZoneDefs.sort(function(a,b){return _zoneEffectiveNum(a)-_zoneEffectiveNum(b);});
+  f.vrtZoneDefs.forEach(function(z,i){ z.num=i+1; });
+  f.vrt=true; f.vrtZones=f.vrtZoneDefs.length;
+}
+function fertCommitImport(){
+  pushUndo('Import soil tests');
+  var R=_stImp.rows, added=0, replaced=0, review=0, skipped=0, zonesAdded=0;
+  R.forEach(function(r){
+    if(r.choice==='skip'){ skipped++; return; }
+    var f=r.fieldId?S.fields.find(function(x){return x.id===r.fieldId;}):null;
+    var zone=r.choice, flag='';
+    var guess=isNaN(parseInt(r.sampleId,10))?'composite':String(parseInt(r.sampleId,10));
+    if(!f){ flag='unmatched'; zone=guess; review++; }
+    else if(zone==='review'){ flag='hold'; zone=guess; review++; }
+    else {
+      if(zone==='addzone'){ var n=parseInt(r.sampleId,10); _stAddZoneToField(f,n,r.acres); zone=String(n); zonesAdded++; }
+      if(r.issue&&!r._touched){ flag='confirm'; review++; }
+    }
+    var t=_stToTest(r,zone,flag);
+    if(f&&!flag){
+      var before=S.soilTests.length;
+      S.soilTests=S.soilTests.filter(function(x){ return !(x.fieldId===f.id&&x.zone===zone&&String(x.year)===String(t.year)); });
+      if(S.soilTests.length<before) replaced++;
+    }
+    S.soilTests.push(t); added++;
+  });
+  save(); closeM('fertimport'); renderFertility();
+  fdToast('Imported '+added+' soil test'+(added!==1?'s':'')+(replaced?' ('+replaced+' replaced)':'')+(zonesAdded?' · '+zonesAdded+' zone'+(zonesAdded>1?'s':'')+' added':'')+(review?' · '+review+' in the review list':'')+(skipped?' · '+skipped+' skipped':''),'success');
+}
+// Fix-ups from the review list
+function fertReviewSet(tid,what,val){
+  var t=S.soilTests.find(function(x){return x.id===tid;}); if(!t) return;
+  if(what==='field'){ t.fieldId=val; if(val&&t.flag==='unmatched') t.flag='hold'; }
+  else if(what==='zone'){
+    if(val==='addzone'){ var f=S.fields.find(function(x){return x.id===t.fieldId;}); var n=parseInt(t.sampleId,10); if(f&&!isNaN(n)){ _stAddZoneToField(f,n,t.acres); t.zone=String(n); } }
+    else if(val==='skip'){ S.soilTests=S.soilTests.filter(function(x){return x.id!==tid;}); }
+    else t.zone=val;
+  }
+  else if(what==='ok'){ if(t.fieldId){ t.flag=''; S.soilTests=S.soilTests.filter(function(x){ return x.id===t.id||!(x.fieldId===t.fieldId&&x.zone===t.zone&&String(x.year)===String(t.year)&&!x.flag); }); } else { alert('Pick the field first.'); return; } }
+  save(); renderFertility();
+}
+function fertDeleteTest(tid){ pushUndo('Delete soil test'); S.soilTests=S.soilTests.filter(function(x){return x.id!==tid;}); save(); renderFertility(); }
+
+// ── Fertility screens ───────────────────────────────────────────────
+var _fertUI={tab:'plans',planId:null,growerId:'',crop:'Soybeans',open:{}};
+try{ var _fu=JSON.parse(localStorage.getItem('fd_fertUI')||'null'); if(_fu) Object.assign(_fertUI,_fu,{open:{}}); }catch(e){}
+function _fertSaveUI(){ try{ localStorage.setItem('fd_fertUI',JSON.stringify({tab:_fertUI.tab,planId:_fertUI.planId,growerId:_fertUI.growerId,crop:_fertUI.crop})); }catch(e){} }
+function fertSetTab(t){ _fertUI.tab=t; _fertSaveUI(); renderFertility(); }
+function fertSetGrower(g){ _fertUI.growerId=g; _fertSaveUI(); renderFertility(); }
+function _fertGrowerSel(){
+  var gs=S.growers.slice().sort(function(a,b){return a.name.localeCompare(b.name);});
+  return '<select class="tb-sel" id="fert-grower" onchange="fertSetGrower(this.value)"><option value="">All growers</option>'+gs.map(function(g){return '<option value="'+g.id+'"'+(g.id===_fertUI.growerId?' selected':'')+'>'+_escS(g.name)+'</option>';}).join('')+'</select>';
+}
+function _fertReviewTests(gid){
+  var g=gid?S.growers.find(function(x){return x.id===gid;}):null;
+  var gn=g?g.name.toLowerCase():'';
+  return (S.soilTests||[]).filter(function(t){
+    if(!t.flag) return false;
+    if(!gid) return true;
+    if(t.fieldId){ var f=S.fields.find(function(x){return x.id===t.fieldId;}); return f&&f.growerId===gid; }
+    var tg=(t.growerName||'').toLowerCase();
+    return !tg||gn.indexOf(tg.split(' ')[0])>=0||tg.indexOf(gn.split(' ')[0])>=0;
+  });
+}
+function renderFertility(){
+  var el=document.getElementById('fertWrap'); if(!el) return;
+  _fertInit();
+  var nRev=_fertReviewTests(_fertUI.growerId).length;
+  var tabs=[['plans','📋 P & K Plans'],['zones','🧪 Zones & Soil Tests'+(nRev?' <span class="fert-badge">'+nRev+'</span>':'')],['settings','⚙ Equations & Settings']];
+  var h='<div class="vh"><div><div class="vht">Fertility</div><div class="vhs">VRT phosphorus &amp; potash plans · soil tests · yield goals by zone</div></div>'
+    +'<div class="vh-right">'+_fertGrowerSel()+'<button class="btn btn-og btn-sm" onclick="fertOpenImport()">📥 Import Soil Tests</button></div></div>';
+  h+='<div class="fert-tabs">'+tabs.map(function(t){return '<button class="'+(_fertUI.tab===t[0]?'on':'')+'" onclick="fertSetTab(\''+t[0]+'\')">'+t[1]+'</button>';}).join('')+'</div>';
+  h+='<div class="fert-body">';
+  if(_fertUI.tab==='plans') h+=_fertPlansHTML();
+  else if(_fertUI.tab==='zones') h+=_fertZonesHTML();
+  else h+=_fertSettingsHTML();
+  h+='</div>';
+  el.innerHTML=h;
+}
+
+// ═══ PLANS ═══
+function _fertPlan(){ return (S.fertPlans||[]).find(function(p){return p.id===_fertUI.planId;})||null; }
+function fertNewPlan(){
+  var last=(S.fertPlans||[]).slice(-1)[0]||{};
+  var fert=S.products.filter(function(p){return fertProdHasAnalysis(p);});
+  var find=function(re){ var p=fert.find(function(x){return re.test(x.name);}); return p?p.id:''; };
+  var g=_fertUI.growerId?S.growers.find(function(x){return x.id===_fertUI.growerId;}):null;
+  var plan={id:uid(),name:(g?g.name+' — ':'')+'Fall P&K '+S.curSeason,season:S.curSeason,growerId:_fertUI.growerId||'',fieldIds:[],
+    years:last.years||2,crops:last.crops||['__field__','Soybeans','Soybeans'],pMode:last.pMode||'perYear',pPct2:last.pPct2!=null?last.pPct2:100,pPct3:last.pPct3!=null?last.pPct3:50,
+    kPct2:last.kPct2!=null?last.kPct2:100,kPct3:last.kPct3!=null?last.kPct3:50,pOn:true,kOn:true,
+    pProdId:last.pProdId||find(/mesz|12-40/i)||find(/11-52|map/i),kProdId:last.kProdId||find(/potash|0-0-60|00-00-60/i),
+    pLim:last.pLim||{min:'',max:'',round:5},kLim:last.kLim||{min:'',max:'',round:5},mode:last.mode||'blend',createdAt:new Date().toISOString()};
+  S.fertPlans.push(plan); _fertUI.planId=plan.id; _fertSaveUI(); save(); renderFertility();
+}
+function fertOpenPlan(id){ _fertUI.planId=id; _fertSaveUI(); renderFertility(); }
+function fertDeletePlan(){
+  var p=_fertPlan(); if(!p) return;
+  if(!confirm('Delete plan "'+p.name+'"?\n\nApplications already made from it stay.')) return;
+  pushUndo('Delete P&K plan'); S.fertPlans=S.fertPlans.filter(function(x){return x.id!==p.id;}); _fertUI.planId=null; save(); renderFertility();
+}
+function fertDupPlan(){
+  var p=_fertPlan(); if(!p) return;
+  var n=JSON.parse(JSON.stringify(p)); n.id=uid(); n.name=p.name+' (copy)'; delete n.programId; delete n.convertedAt; n.createdAt=new Date().toISOString();
+  S.fertPlans.push(n); _fertUI.planId=n.id; save(); renderFertility();
+}
+function fertSet(key,val){
+  var p=_fertPlan(); if(!p) return;
+  var path=key.split('.'); var o=p; for(var i=0;i<path.length-1;i++){ o=o[path[i]]=o[path[i]]||{}; }
+  o[path[path.length-1]]=val;
+  if(key==='pProdId'||key==='kProdId'){ var pr=S.products.find(function(x){return x.id===val;}); if(pr&&!fertProdHasAnalysis(pr)){ fertNeedAnalysis(pr.id,key); return; } }
+  save(); renderFertility();
+}
+// A product can't be used until it has an analysis
+var _fertAnaFor=null;
+function fertNeedAnalysis(pid,key){
+  _fertAnaFor={pid:pid,key:key};
+  var p=_fertPlan(); if(p){ p[key]=''; save(); }
+  editProd(pid);
+  setTimeout(function(){ var w=document.getElementById('p-an-n'); if(w){ try{ toggleAnalysisWrap&&document.getElementById('p-t').value!=='fertilizer'&&(document.getElementById('p-t').value='fertilizer',toggleAnalysisWrap()); }catch(e){} w.focus(); } fdToast('Enter the N-P-K-S-Zn analysis (and $/ton) for this product before using it in a plan','error'); },80);
+}
+function fertAfterProductSave(){
+  if(!_fertAnaFor) return;
+  var pr=S.products.find(function(x){return x.id===_fertAnaFor.pid;}); var p=_fertPlan();
+  if(pr&&p&&fertProdHasAnalysis(pr)){ p[_fertAnaFor.key]=pr.id; save(); }
+  _fertAnaFor=null; renderFertility();
+}
+function _fertProdSel(key,cur){
+  var fert=S.products.filter(function(p){return p.type==='fertilizer'||fertProdHasAnalysis(p);}).sort(function(a,b){ return (fertProdHasAnalysis(b)-fertProdHasAnalysis(a))||a.name.localeCompare(b.name); });
+  return '<select class="fc fert-sel" onchange="fertSet(\''+key+'\',this.value)"><option value="">— choose —</option>'
+    +fert.map(function(p){ var ok=fertProdHasAnalysis(p); return '<option value="'+p.id+'"'+(p.id===cur?' selected':'')+'>'+(ok?_escS(fertProdLabel(p)):_escS(p.name)+' — needs analysis')+'</option>'; }).join('')+'</select>';
+}
+function _fertPriceTag(pid){
+  var p=pid?S.products.find(function(x){return x.id===pid;}):null; if(!p) return '';
+  var pt=fertPricePerTon(p);
+  return '<span class="fert-price" title="Price from the product library — click to edit" onclick="editProd(\''+p.id+'\')">'+(pt?_money(pt).replace('.00','')+'/ton':'<span style="color:var(--red)">no price</span>')+' ✎</span>';
+}
+function fertAddFields(ids){
+  var p=_fertPlan(); if(!p) return;
+  ids.forEach(function(id){ if(p.fieldIds.indexOf(id)<0) p.fieldIds.push(id); });
+  save(); renderFertility();
+}
+function fertRemoveField(id){ var p=_fertPlan(); if(!p) return; p.fieldIds=p.fieldIds.filter(function(x){return x!==id;}); save(); renderFertility(); }
+function fertOpenFieldPicker(){
+  var p=_fertPlan(); if(!p) return;
+  var gid=p.growerId||_fertUI.growerId;
+  var fs=S.fields.filter(function(f){return !gid||f.growerId===gid;}).sort(function(a,b){return a.name.localeCompare(b.name);});
+  var crops=[...new Set(fs.map(function(f){return getFieldCrop(f.id,p.season)||'';}))].filter(Boolean).sort();
+  var h='<div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px"><button class="btn btn-xs btn-gh" onclick="fertPickAll(\'tests\')">With soil tests</button><button class="btn btn-xs btn-gh" onclick="fertPickAll(\'all\')">All</button><button class="btn btn-xs btn-gh" onclick="fertPickAll(\'none\')">None</button>'
+    +crops.map(function(c){return '<button class="btn btn-xs btn-gh" onclick="fertPickAll(\'crop\',\''+_escS(c)+'\')">'+_escS(c)+' ('+p.season+')</button>';}).join('')+'</div>';
+  h+='<div style="max-height:52vh;overflow:auto;border:1px solid var(--rule);border-radius:var(--r)"><table class="br-tbl"><thead><tr><th></th><th>Field</th><th>'+p.season+' crop</th><th>Zones</th><th>Soil tests</th><th style="text-align:right">Acres</th></tr></thead><tbody>';
+  fs.forEach(function(f){
+    var zs=fertZones(f); var tested=zs.filter(function(z){return fertTestFor(f.id,z.key,p.season);}).length;
+    var inPlan=p.fieldIds.indexOf(f.id)>=0;
+    h+='<tr><td><input type="checkbox" class="fert-pick" value="'+f.id+'" data-crop="'+_escS(getFieldCrop(f.id,p.season)||'')+'" data-tests="'+tested+'"'+(inPlan?' checked':'')+'></td><td><b>'+_escS(f.name)+'</b>'+(gid?'':' <span style="color:var(--muted);font-size:10.5px">'+_escS((S.growers.find(function(g){return g.id===f.growerId;})||{}).name||'')+'</span>')+'</td><td>'+_escS(getFieldCrop(f.id,p.season)||'—')+'</td>'
+      +'<td>'+(zs[0].key==='whole'?'<span style="color:var(--muted)">whole field</span>':zs.length)+'</td><td>'+(tested?'<span style="color:var(--leaf)">✓ '+tested+'/'+zs.length+'</span>':'<span style="color:var(--muted)">none</span>')+'</td><td style="text-align:right;font-family:IBM Plex Mono,monospace">'+fAc(f).toFixed(1)+'</td></tr>';
+  });
+  h+='</tbody></table></div>';
+  document.getElementById('fertPickBody').innerHTML=h;
+  openM('fertpick');
+}
+function fertPickAll(mode,crop){
+  document.querySelectorAll('.fert-pick').forEach(function(cb){
+    cb.checked=mode==='all'?true:mode==='none'?false:mode==='tests'?(+cb.dataset.tests>0):(cb.dataset.crop===crop||cb.checked);
+  });
+}
+function fertConfirmPick(){
+  var p=_fertPlan(); if(!p) return;
+  p.fieldIds=[...document.querySelectorAll('.fert-pick:checked')].map(function(cb){return cb.value;});
+  save(); closeM('fertpick'); renderFertility();
+}
+// Zone edits from the plan table
+function fertZoneSet(fid,key,what,val,crop){
+  var zd=fertZoneData(fid,key,true);
+  if(what==='yg'){ if(val==='') delete zd.yg[crop]; else zd.yg[crop]=+val; }
+  else if(what==='target'){ var _st=fertSettings(); var _def=_st.targets&&_st.targets[key]!==undefined&&_st.targets[key]!==''?+_st.targets[key]:+_st.defaultTarget; if(val===''||+val===_def) delete zd.target; else zd.target=+val; }
+  else if(what==='mode'){ zd.optOut=val!=='build'; zd.outMode=val==='flat'?'flat':'maintain'; if(val==='build'){ zd.optOut=false; } }
+  else if(what==='flat'){ zd.flat=val; }
+  save(); renderFertility();
+}
+function _fertPlanCalc(p){
+  var fields=p.fieldIds.map(function(id){return S.fields.find(function(f){return f.id===id;});}).filter(Boolean);
+  var res=fields.map(function(f){return fertCalcField(p,f);});
+  var T={ac:0,pLb:0,kLb:0,cost:0,n:0,p:0,k:0,s:0,zn:0,issues:0};
+  res.forEach(function(fr){ fr.rows.forEach(function(x){ var a=x.zone.acres||0; T.ac+=a; T.pLb+=(x.r.P?x.r.P.rate:0)*a; T.kLb+=(x.r.K?x.r.K.rate:0)*a; T.cost+=x.r.cost*a; ['n','p','k','s','zn'].forEach(function(k){T[k]+=x.r.nutr[k]*a;}); if(x.r.issues.length) T.issues++; }); });
+  return {res:res,T:T};
+}
+function _fertPlansHTML(){
+  var plans=(S.fertPlans||[]).filter(function(p){return !_fertUI.growerId||p.growerId===_fertUI.growerId||!p.growerId;});
+  var h='<div class="fert-plan-list">'+plans.map(function(p){
+    var g=p.growerId?(S.growers.find(function(x){return x.id===p.growerId;})||{}).name:'';
+    return '<div class="fert-plan-chip'+(p.id===_fertUI.planId?' on':'')+'" onclick="fertOpenPlan(\''+p.id+'\')"><b>'+_escS(p.name)+'</b><span>'+p.season+' · '+p.fieldIds.length+' fields'+(p.convertedAt?' · ✓ sent to applications':'')+'</span></div>';
+  }).join('')+'<div class="fert-plan-chip new" onclick="fertNewPlan()"><b>＋ New plan</b><span>pick fields, years, products</span></div></div>';
+  var p=_fertPlan();
+  if(!p){ return h+'<div class="fert-empty">'+(plans.length?'Pick a plan above or start a new one.':'No P &amp; K plans yet. Import soil tests and enter yield goals under <b>Zones &amp; Soil Tests</b>, then start a plan.')+'</div>'; }
+  var ro=isSeasonLocked(p.season);
+  var cropSel=function(i){
+    var cur=(p.crops||[])[i]||'';
+    return '<select class="fc fert-sel" onchange="var c=_fertPlan().crops=_fertPlan().crops||[];c['+i+']=this.value;save();renderFertility()">'
+      +(i===0?'<option value="__field__"'+(cur==='__field__'||!cur?' selected':'')+'>Each field\'s '+p.season+' crop</option>':'')
+      +CROPS.filter(function(c){return c!=='Fallow';}).map(function(c){return '<option'+(c===cur?' selected':'')+'>'+c+'</option>';}).join('')+'</select>';
+  };
+  var Y=p.years||1;
+  h+='<div class="fert-card">';
+  h+='<div class="fert-row"><label class="fl2">Plan<input class="fc" value="'+_escS(p.name)+'" onchange="fertSet(\'name\',this.value)" style="min-width:260px"></label>'
+    +'<label class="fl2">Season<select class="fc fert-sel" onchange="fertSet(\'season\',this.value)">'+S.seasons.map(function(s){return '<option'+(s===p.season?' selected':'')+'>'+s+'</option>';}).join('')+'</select></label>'
+    +'<label class="fl2">Grower<select class="fc fert-sel" onchange="fertSet(\'growerId\',this.value)"><option value="">Any</option>'+S.growers.slice().sort(function(a,b){return a.name.localeCompare(b.name);}).map(function(g){return '<option value="'+g.id+'"'+(g.id===p.growerId?' selected':'')+'>'+_escS(g.name)+'</option>';}).join('')+'</select></label>'
+    +'<span style="flex:1"></span><button class="btn btn-xs btn-gh" onclick="fertDupPlan()">⧉ Copy</button><button class="btn btn-xs btn-r" onclick="fertDeletePlan()">🗑</button></div>';
+  h+='<div class="fert-row"><label class="fl2">Crop years<select class="fc fert-sel" onchange="fertSet(\'years\',+this.value)">'+[1,2,3].map(function(n){return '<option value="'+n+'"'+(n===Y?' selected':'')+'>'+n+' year'+(n>1?'s':'')+'</option>';}).join('')+'</select></label>'
+    +'<label class="fl2">Year 1 crop'+cropSel(0)+'</label>'+(Y>1?'<label class="fl2">Year 2 crop'+cropSel(1)+'</label>':'')+(Y>2?'<label class="fl2">Year 3 crop'+cropSel(2)+'</label>':'');
+  if(Y>1){
+    h+='<label class="fl2">P for later years<select class="fc fert-sel" onchange="fertSet(\'pMode\',this.value)"><option value="perYear"'+(p.pMode!=='pct'?' selected':'')+'>Each year\'s crop + yield goal</option><option value="pct"'+(p.pMode==='pct'?' selected':'')+'>% of year 1</option></select></label>';
+    if(p.pMode==='pct') h+='<label class="fl2">P yr 2 %<input class="fc fert-num" type="number" value="'+_escS(p.pPct2)+'" onchange="fertSet(\'pPct2\',+this.value)"></label>'+(Y>2?'<label class="fl2">P yr 3 %<input class="fc fert-num" type="number" value="'+_escS(p.pPct3)+'" onchange="fertSet(\'pPct3\',+this.value)"></label>':'');
+    h+='<label class="fl2">K yr 2 %<input class="fc fert-num" type="number" value="'+_escS(p.kPct2)+'" onchange="fertSet(\'kPct2\',+this.value)"></label>'+(Y>2?'<label class="fl2">K yr 3 %<input class="fc fert-num" type="number" value="'+_escS(p.kPct3)+'" onchange="fertSet(\'kPct3\',+this.value)"></label>':'');
+  }
+  h+='</div>';
+  // products
+  var nutRow=function(lbl,on,key,lim,limKey){
+    return '<div class="fert-row" style="align-items:center"><label class="fert-chk"><input type="checkbox"'+(p[on]!==false?' checked':'')+' onchange="fertSet(\''+on+'\',this.checked)"><b>'+lbl+'</b></label>'
+      +_fertProdSel(key,p[key])+_fertPriceTag(p[key])
+      +'<label class="fl2 inl">Min<input class="fc fert-num" type="number" value="'+_escS(lim.min)+'" onchange="fertSet(\''+limKey+'.min\',this.value)"></label>'
+      +'<label class="fl2 inl">Max<input class="fc fert-num" type="number" value="'+_escS(lim.max)+'" onchange="fertSet(\''+limKey+'.max\',this.value)"></label>'
+      +'<label class="fl2 inl">Round<input class="fc fert-num" type="number" value="'+_escS(lim.round)+'" onchange="fertSet(\''+limKey+'.round\',this.value)"></label></div>';
+  };
+  h+=nutRow('P',  'pOn','pProdId',p.pLim||{},'pLim')+nutRow('K','kOn','kProdId',p.kLim||{},'kLim');
+  h+='<div class="fert-row" style="align-items:center"><span class="fl2" style="margin:0">Output</span><div class="br-seg" style="margin:0;width:auto">'
+    +'<button class="'+(p.mode!=='twin'?'on':'')+'" onclick="fertSet(\'mode\',\'blend\')">Blend — one rate per zone</button><button class="'+(p.mode==='twin'?'on':'')+'" onclick="fertSet(\'mode\',\'twin\')">Twin bin — a rate per hopper</button></div>'
+    +'<span style="font-size:11px;color:var(--muted)">Prices come from the product library (click a price to change it).</span></div>';
+  h+='</div>';
+  // results
+  var C=_fertPlanCalc(p), T=C.T;
+  var pp=S.products.find(function(x){return x.id===p.pProdId;}), kp=S.products.find(function(x){return x.id===p.kProdId;});
+  var avg=function(v){return T.ac>0?v/T.ac:NaN;};
+  var twin=p.mode==='twin';
+  h+='<div class="fert-totals">'
+    +'<div class="stat"><span>Acres</span><b>'+_fmt0(T.ac,1)+'</b>'+p.fieldIds.length+' fields</div>'
+    +(p.pOn!==false&&pp?'<div class="stat"><span>'+(twin?'Hopper A · ':'')+_escS(pp.name)+'</span><b>'+_fmt0(T.pLb/2000,2)+' T</b>'+_fmt0(avg(T.pLb))+' lb/ac avg · '+_money(T.pLb/2000*fertPricePerTon(pp))+'</div>':'')
+    +(p.kOn!==false&&kp?'<div class="stat"><span>'+(twin?'Hopper B · ':'')+_escS(kp.name)+'</span><b>'+_fmt0(T.kLb/2000,2)+' T</b>'+_fmt0(avg(T.kLb))+' lb/ac avg · '+_money(T.kLb/2000*fertPricePerTon(kp))+'</div>':'')
+    +(twin?'':'<div class="stat"><span>Blend total</span><b>'+_fmt0((T.pLb+T.kLb)/2000,2)+' T</b>'+_fmt0(avg(T.pLb+T.kLb))+' lb/ac avg</div>')
+    +'<div class="stat"><span>Cost</span><b>'+_money(T.cost)+'</b>'+_money(avg(T.cost))+' /ac</div>'
+    +'<div class="stat"><span>Nutrients avg lb/ac</span><div style="font-size:11.5px;margin-top:3px">N '+_fmt0(avg(T.n))+' · P₂O₅ '+_fmt0(avg(T.p))+' · K₂O '+_fmt0(avg(T.k))+(T.s?' · S '+_fmt0(avg(T.s),1):'')+(T.zn?' · Zn '+_fmt0(avg(T.zn),2):'')+'</div></div>'
+    +'</div>';
+  h+='<div class="fert-row" style="margin:10px 0">'+(ro?'<span class="fd-ro-note" style="margin:0">🔒 '+p.season+' is locked</span>':'<button class="btn btn-og btn-sm" onclick="fertOpenFieldPicker()">＋ Fields…</button>')
+    +'<span style="flex:1"></span>'+(T.issues?'<span style="color:var(--gold);font-size:12px">⚠ '+T.issues+' zone'+(T.issues>1?'s':'')+' missing data</span>':'')
+    +'<button class="btn btn-gh btn-sm" onclick="fertExportCsv()">⬇ CSV</button><button class="btn btn-gh btn-sm" onclick="fertPrint()">🖨 Print</button>'
+    +(ro?'':'<button class="btn btn-g btn-sm" onclick="fertConvertPlan()" title="Write these zone rates onto each field as a planned program, so they show in the tracker, map layers and reports">→ '+(p.convertedAt?'Update applications':'Convert to applications')+'</button>')+'</div>';
+  if(!p.fieldIds.length) h+='<div class="fert-empty">No fields in this plan yet — click <b>＋ Fields…</b></div>';
+  C.res.forEach(function(fr){ h+=_fertFieldTable(p,fr,pp,kp,twin,ro); });
+  return h;
+}
+function fertToggleField(fid){ _fertUI.open[fid]=_fertUI.open[fid]===false?true:false; renderFertility(); }
+function _fertFieldTable(p,fr,pp,kp,twin,ro){
+  var f=fr.f, Y=p.years||1, crops=fr.o.crops;
+  var open=_fertUI.open[f.id]!==false;
+  var ft=fr.T, avg=function(v){return ft.ac>0?v/ft.ac:NaN;};
+  var g=S.growers.find(function(x){return x.id===f.growerId;});
+  var h='<div class="fert-field"><div class="fert-fh" onclick="fertToggleField(\''+f.id+'\')"><span>'+(open?'▾':'▸')+'</span><b>'+_escS(f.name)+'</b>'
+    +'<span class="fert-fsub">'+(p.growerId?'':_escS(g?g.name:'')+' · ')+_escS(crops.slice(0,Y).filter(Boolean).join(' → ')||'no crop')+' · '+_fmt0(ft.ac,1)+' ac</span>'
+    +'<span style="flex:1"></span><span class="fert-fsum">'+(pp?_escS(pp.name.split(' ')[0])+' '+_fmt0(avg(ft.pLb))+'':'')+(kp?' · '+_escS(kp.name.split(' ')[0])+' '+_fmt0(avg(ft.kLb)):'')+' lb/ac · '+_money(avg(ft.cost))+'/ac'+(ft.issues?' · <span style="color:var(--gold)">⚠ '+ft.issues+'</span>':'')+'</span>'
+    +(ro?'':'<button class="btn btn-xs btn-gh" onclick="event.stopPropagation();fertRemoveField(\''+f.id+'\')" title="Remove from plan">✕</button>')+'</div>';
+  if(!open) return h+'</div>';
+  h+='<div style="overflow-x:auto"><table class="fert-tbl"><thead><tr><th style="text-align:left">Zone</th><th>Acres</th><th>Olsen P</th><th>K</th><th>Test</th>';
+  // one yield-goal column per crop used (goals are saved per crop, so soy→soy is one column)
+  var ygCrops=[]; crops.slice(0,(p.pMode==='pct')?1:Y).forEach(function(c){ if(c&&ygCrops.indexOf(c)<0) ygCrops.push(c); });
+  ygCrops.forEach(function(c){ h+='<th>YG<br>'+_escS(c.replace('Spring ','').slice(0,10))+'</th>'; });
+  h+='<th>Target<br>ppm</th><th>P build</th><th title="Sufficiency / build / removal, lb P₂O₅">Suff/Build/Rem</th><th>P₂O₅</th><th class="hp">'+(pp?_escS(pp.name.split(' ')[0]):'P prod')+'<br>lb/ac</th><th>K₂O</th><th class="hk">'+(kp?_escS(kp.name.split(' ')[0]):'K prod')+'<br>lb/ac</th>'
+    +(twin?'':'<th>Blend<br>lb/ac</th>')+'<th>$/ac</th><th></th></tr></thead><tbody>';
+  fr.rows.forEach(function(x){
+    var z=x.zone, r=x.r, tr=x.test, zd=x.zd||{};
+    var mode=zd.optOut?(zd.outMode==='flat'?'flat':'maintain'):'build';
+    var dis=ro?' disabled':'';
+    h+='<tr><td style="text-align:left"><b>'+_escS(z.name)+'</b></td><td>'+_fmt0(z.acres,1)+'</td>'
+      +'<td>'+(tr&&tr.t.P!==''?_escS(tr.t.P):'<span class="miss">—</span>')+'</td><td>'+(tr&&tr.t.K!==''?_escS(tr.t.K):'<span class="miss">—</span>')+'</td>'
+      +'<td class="tsrc">'+(tr?(tr.t.year||'')+(tr.src==='composite'?' <span title="Field composite sample">C</span>':tr.src==='average'?' <span title="Average of zone samples">avg</span>':''):'')+'</td>';
+    for(var y=0;y<ygCrops.length;y++){
+      var c=ygCrops[y]; var v=fertYG(f.id,z.key,c);
+      h+='<td><input class="fert-in'+(isFinite(v)?'':' empty')+'" type="number" value="'+(isFinite(v)?v:'')+'"'+dis+' onchange="fertZoneSet(\''+f.id+'\',\''+z.key+'\',\'yg\',this.value,\''+_escS(c)+'\')"></td>';
+    }
+    h+='<td><input class="fert-in" type="number" value="'+_escS(x.input.target)+'"'+(mode!=='build'||ro?' disabled':'')+' onchange="fertZoneSet(\''+f.id+'\',\''+z.key+'\',\'target\',this.value)"></td>'
+      +'<td><select class="fert-in wide"'+dis+' onchange="fertZoneSet(\''+f.id+'\',\''+z.key+'\',\'mode\',this.value)"><option value="build"'+(mode==='build'?' selected':'')+'>Build</option><option value="maintain"'+(mode==='maintain'?' selected':'')+'>Maintain</option><option value="flat"'+(mode==='flat'?' selected':'')+'>Flat lb</option></select>'
+      +(mode==='flat'?'<input class="fert-in" type="number" value="'+_escS(zd.flat)+'"'+dis+' onchange="fertZoneSet(\''+f.id+'\',\''+z.key+'\',\'flat\',this.value)">':'')+'</td>'
+      +'<td class="bk">'+(r.P?(r.P.flat?'flat':_fmt0(r.P.suff)+' / '+_fmt0(r.P.build)+' / '+_fmt0(r.P.rem)):'')+'</td>'
+      +'<td>'+(r.P?_fmt0(r.P.p2o5):'—')+'</td><td class="rate hp">'+(r.P?_fmt0(r.P.rate):'—')+'</td>'
+      +'<td'+(r.K&&r.K.credit>0?' title="Need '+_fmt0(r.K.need)+', credit '+_fmt0(r.K.credit,1)+' from the P product"':'')+'>'+(r.K?_fmt0(r.K.k2o):'—')+'</td><td class="rate hk">'+(r.K?_fmt0(r.K.rate):'—')+'</td>'
+      +(twin?'':'<td class="rate">'+(r.P||r.K?_fmt0(r.total):'—')+'</td>')+'<td>'+(r.P||r.K?_money(r.cost):'')+'</td>'
+      +'<td class="iss">'+_escS(r.issues.join('; '))+'</td></tr>';
+  });
+  h+='</tbody></table></div></div>';
+  return h;
+}
+
+// ═══ Convert a plan into planned applications ═══
+function fertConvertPlan(){
+  var p=_fertPlan(); if(!p) return;
+  if(isSeasonLocked(p.season)){ fdToast('🔒 '+p.season+' is locked','error'); return; }
+  var pp=p.pOn!==false?S.products.find(function(x){return x.id===p.pProdId;}):null, kp=p.kOn!==false?S.products.find(function(x){return x.id===p.kProdId;}):null;
+  if(!pp&&!kp){ alert('Pick at least one product.'); return; }
+  var C=_fertPlanCalc(p);
+  var withRates=C.res.filter(function(fr){return fr.rows.some(function(x){return (x.r.P&&x.r.P.rate>0)||(x.r.K&&x.r.K.rate>0);});});
+  if(!withRates.length){ alert('No field in this plan has a rate yet.'); return; }
+  var existing=S.fieldProgs.filter(function(fp){return fp.fertPlanId===p.id;});
+  if(!confirm((existing.length?'Update':'Create')+' a planned "'+p.name+'" application on '+withRates.length+' field'+(withRates.length>1?'s':'')+'?\n\nZone rates are written per field ('+(p.mode==='twin'?'twin bin — one rate per product':'blend — both products, rates per zone')+'). You can mark them applied later.'+(existing.some(function(fp){return fp.status==='applied';})?'\n\nRecords already marked APPLIED are left alone.':''))) return;
+  pushUndo('Convert P&K plan');
+  var prods=[pp,kp].filter(Boolean); if(pp&&kp&&pp.id===kp.id) prods=[pp];
+  var T=C.T;
+  var avgRate=function(prod){ var lb=0; C.res.forEach(function(fr){fr.rows.forEach(function(x){ var a=x.zone.acres||0; if(pp&&prod.id===pp.id&&x.r.P) lb+=x.r.P.rate*a; if(kp&&prod.id===kp.id&&x.r.K) lb+=x.r.K.rate*a; });}); return T.ac>0?Math.round(lb/T.ac):0; };
+  var prog=p.programId?S.programs.find(function(x){return x.id===p.programId;}):null;
+  if(!prog){ prog={id:uid(),crops:[],placement:'Broadcast',notes:''}; S.programs.push(prog); p.programId=prog.id; }
+  Object.assign(prog,{name:p.name,type:'fert-product',timing:'Fall',season:p.season,growerId:p.growerId||null,
+    notes:'From P&K plan ('+(p.mode==='twin'?'twin bin':'blend')+') — rates set per zone on each field',
+    ingredients:prods.map(function(pr){ return {productId:pr.id,product:pr.name,rate:avgRate(pr),unit:'lb/ac',timing:'',cu:fertPricePerTon(pr)/2000}; })});
+  var made=0, upd=0;
+  withRates.forEach(function(fr){
+    var f=fr.f; var fp=existing.find(function(x){return x.fieldId===f.id;});
+    if(fp&&fp.status==='applied') return;
+    var vr={}, ov={};
+    prods.forEach(function(pr){ vr[pr.id]={}; });
+    var whole=fr.rows.length===1&&fr.rows[0].zone.key==='whole';
+    fr.rows.forEach(function(x){
+      var r=x.r;
+      prods.forEach(function(pr){
+        var v=0; if(pp&&pr.id===pp.id&&r.P) v+=r.P.rate; if(kp&&pr.id===kp.id&&r.K) v+=r.K.rate;
+        if(whole) ov[pr.id]=v; else vr[pr.id][x.zone.key]=v;
+      });
+    });
+    if(!fp){ fp={id:uid(),fieldId:f.id,programId:prog.id,season:p.season,notes:'',plantingIds:null,treatmentAreaId:null,cropZoneId:null,status:'planned',fertPlanId:p.id}; S.fieldProgs.push(fp); made++; } else upd++;
+    fp.programId=prog.id; fp.vrtRates=whole?{}:vr; if(whole) fp.rateOverrides=ov; else delete fp.rateOverrides;
+  });
+  p.convertedAt=new Date().toISOString();
+  save(); renderFertility(); try{ renderPlan(); renderPrograms(); }catch(e){}
+  fdToast('→ '+(made?made+' planned application'+(made>1?'s':'')+' created':'')+(made&&upd?', ':'')+(upd?upd+' updated':'')+' — see Programs, the Applications map layer and reports','success');
+}
+
+// ═══ Export / print ═══
+function _fertPlanRows(p){
+  var C=_fertPlanCalc(p), pp=S.products.find(function(x){return x.id===p.pProdId;}), kp=S.products.find(function(x){return x.id===p.kProdId;});
+  var Y=p.years||1;
+  var head=['Grower','Field','Zone','Acres','Olsen P','K','Test year'];
+  for(var y=0;y<Y;y++) head.push('YG yr'+(y+1));
+  head=head.concat(['Target','P build','Suff','Build','Removal','P2O5 lb/ac',(pp?pp.name:'P product')+' lb/ac','K2O lb/ac',(kp?kp.name:'K product')+' lb/ac','Total lb/ac','$/ac','Zone tons','Issues']);
+  var rows=[head];
+  C.res.forEach(function(fr){
+    var g=S.growers.find(function(x){return x.id===fr.f.growerId;});
+    fr.rows.forEach(function(x){
+      var r=x.r, zd=x.zd||{}, a=x.zone.acres||0;
+      var row=[g?g.name:'',fr.f.name,x.zone.name,a.toFixed(1),x.input.P,x.input.K,x.test?x.test.t.year+(x.test.src!=='zone'?' ('+x.test.src+')':''):''];
+      for(var y=0;y<Y;y++) row.push(isFinite(x.input.yg[y])?x.input.yg[y]:'');
+      var f1=function(v){return isFinite(v)?(+v).toFixed(1):'';};
+      row=row.concat([x.input.target,zd.optOut?(zd.outMode==='flat'?'Flat':'Maintain'):'Build',r.P?f1(r.P.suff):'',r.P?f1(r.P.build):'',r.P?f1(r.P.rem):'',r.P?f1(r.P.p2o5):'',r.P?r.P.rate:'',r.K?f1(r.K.k2o):'',r.K?r.K.rate:'',r.total,r.cost.toFixed(2),(r.total*a/2000).toFixed(2),r.issues.join('; ')]);
+      rows.push(row);
+    });
+  });
+  return {rows:rows,C:C,pp:pp,kp:kp};
+}
+function fertExportCsv(){
+  var p=_fertPlan(); if(!p) return;
+  var R=_fertPlanRows(p).rows;
+  var csv=R.map(function(r){return r.map(function(c){c=String(c==null?'':c);return /[",\n]/.test(c)?'"'+c.replace(/"/g,'""')+'"':c;}).join(',');}).join('\n');
+  var a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'})); a.download=(p.name||'pk-plan').replace(/[^\w\-]+/g,'_')+'.csv'; a.click();
+  setTimeout(function(){URL.revokeObjectURL(a.href);},1500);
+}
+function fertPrint(){
+  var p=_fertPlan(); if(!p) return;
+  var X=_fertPlanRows(p), T=X.C.T, twin=p.mode==='twin';
+  var w=window.open('','_blank'); if(!w){ alert('Allow pop-ups to print.'); return; }
+  var head=X.rows[0], body=X.rows.slice(1);
+  var keep=[1,2,3,4,5].concat(head.map(function(h,i){return /YG|Target|P build|P2O5|K2O|lb\/ac|\$\/ac|tons/.test(h)?i:-1;}).filter(function(i){return i>=0&&!(twin&&/Total/.test(head[i]));}));
+  var tbl='<table><thead><tr>'+keep.map(function(i){return '<th>'+_escS(head[i])+'</th>';}).join('')+'</tr></thead><tbody>'+body.map(function(r){return '<tr>'+keep.map(function(i){return '<td>'+_escS(r[i])+'</td>';}).join('')+'</tr>';}).join('')+'</tbody></table>';
+  var tot='Acres '+_fmt0(T.ac,1)+' · '+(X.pp?_escS(X.pp.name)+' '+_fmt0(T.pLb/2000,2)+' T':'')+(X.kp?' · '+_escS(X.kp.name)+' '+_fmt0(T.kLb/2000,2)+' T':'')+' · Cost '+_money(T.cost)+' ('+_money(T.ac?T.cost/T.ac:0)+'/ac)';
+  w.document.write('<!doctype html><html><head><meta charset="utf-8"><title>'+_escS(p.name)+'</title><style>body{font:12px system-ui,Arial;margin:18px}h2{margin:0 0 4px}table{border-collapse:collapse;width:100%;margin-top:10px}th,td{border:1px solid #ccc;padding:3px 5px;text-align:right}th{background:#f2f2f2;font-size:10.5px}td:nth-child(1),td:nth-child(2){text-align:left}</style></head><body><h2>'+_escS(p.name)+'</h2><div>'+p.season+' · '+(twin?'Twin bin':'Blend')+' · '+_escS((p.years||1)+' crop year'+((p.years||1)>1?'s':''))+'</div><div style="margin-top:4px"><b>'+tot+'</b></div>'+tbl+'<script>setTimeout(function(){print()},300)<\/script></body></html>');
+  w.document.close();
+}
+
+// ═══ ZONES & SOIL TESTS ═══
+function fertSetCrop(c){ _fertUI.crop=c; _fertSaveUI(); renderFertility(); }
+function fertPasteYG(){
+  var vals=(document.getElementById('fert-paste').value||'').split(/[\r\n\t,]+/).map(function(s){return s.trim();}).filter(function(s){return s!=='';});
+  var ins=[...document.querySelectorAll('.fert-yg-in')];
+  if(!vals.length){ alert('Paste a column of yield goals first (top to bottom, in the order of the rows below).'); return; }
+  pushUndo('Paste yield goals');
+  vals.forEach(function(v,i){ var el=ins[i]; if(!el) return; var zd=fertZoneData(el.dataset.fid,el.dataset.key,true); zd.yg[_fertUI.crop]=+v; });
+  save(); fdToast('Pasted '+Math.min(vals.length,ins.length)+' yield goals'+(vals.length>ins.length?' ('+(vals.length-ins.length)+' extra ignored)':''),'success'); renderFertility();
+}
+function _fertZonesHTML(){
+  var gid=_fertUI.growerId;
+  var h='';
+  // Needs-review list
+  var rev=_fertReviewTests(gid);
+  if(rev.length){
+    h+='<div class="fert-card review"><div class="fert-ch">⚠ Needs review — '+rev.length+' soil test'+(rev.length>1?'s':'')+'</div><div style="font-size:11.5px;color:var(--muted);margin-bottom:6px">Unmatched fields aren\'t used until you pick the field. "Zone or composite?" samples are used as shown — confirm or change them.</div><table class="br-tbl"><thead><tr><th>Lab field ID</th><th>Sample</th><th>Year</th><th>P / K</th><th>Field</th><th>Use as</th><th></th></tr></thead><tbody>';
+    rev.forEach(function(t){
+      var pool=S.fields.filter(function(f){return !gid||f.growerId===gid;}).sort(function(a,b){return a.name.localeCompare(b.name);});
+      var f=t.fieldId?S.fields.find(function(x){return x.id===t.fieldId;}):null;
+      var zs=f?fertZones(f).filter(function(z){return z.key!=='whole';}):[];
+      var n=parseInt(t.sampleId,10);
+      var zo='<option value="composite"'+(t.zone==='composite'?' selected':'')+'>Composite</option>'+zs.map(function(z){return '<option value="'+z.key+'"'+(t.zone===z.key?' selected':'')+'>'+_escS(z.name)+'</option>';}).join('')
+        +(f&&!isNaN(n)&&zs.every(function(z){return z.key!==String(n);})?'<option value="addzone">＋ Add Zone '+n+'</option>':'')+'<option value="skip">Delete this test</option>';
+      h+='<tr><td><b>'+_escS(t.fldCode)+'</b> <span style="color:var(--muted);font-size:10.5px">'+_escS(t.fieldName||t.growerName||'')+'</span></td><td>'+_escS(t.sampleId||'—')+' · '+_escS(t.acres)+' ac</td><td>'+_escS(t.year)+'</td><td>'+_escS(t.P)+' / '+_escS(t.K)+'</td>'
+        +'<td><select class="fc" style="font-size:11.5px;padding:2px 4px" onchange="fertReviewSet(\''+t.id+'\',\'field\',this.value)"><option value="">— pick field —</option>'+pool.map(function(x){return '<option value="'+x.id+'"'+(x.id===t.fieldId?' selected':'')+'>'+_escS(x.name)+'</option>';}).join('')+'</select></td>'
+        +'<td>'+(f?'<select class="fc" style="font-size:11.5px;padding:2px 4px" onchange="fertReviewSet(\''+t.id+'\',\'zone\',this.value)">'+zo+'</select>':'')+'</td>'
+        +'<td><button class="btn btn-xs btn-g" onclick="fertReviewSet(\''+t.id+'\',\'ok\')">✓ OK</button></td></tr>';
+    });
+    h+='</tbody></table></div>';
+  }
+  if(!gid){ return h+'<div class="fert-empty">Pick a grower at the top to see their zones, soil tests and yield goals.</div>'; }
+  var fields=S.fields.filter(function(f){return f.growerId===gid;}).sort(function(a,b){return a.name.localeCompare(b.name);});
+  var crop=_fertUI.crop||'Soybeans';
+  h+='<div class="fert-row" style="align-items:flex-end;margin-bottom:8px"><label class="fl2">Yield goal crop<select class="fc fert-sel" onchange="fertSetCrop(this.value)">'+CROPS.filter(function(c){return c!=='Fallow';}).map(function(c){return '<option'+(c===crop?' selected':'')+'>'+c+'</option>';}).join('')+'</select></label>'
+    +'<label class="fl2">Paste YG column (top to bottom)<textarea class="fc" id="fert-paste" rows="1" style="width:200px;resize:vertical" placeholder="paste from Excel"></textarea></label><button class="btn btn-gh btn-sm" onclick="fertPasteYG()">Paste down</button>'
+    +'<span style="flex:1"></span><span style="font-size:11px;color:var(--muted)">Yield goals are saved per field, zone and crop and carry over every year. Target and P build default from Settings.</span></div>';
+  h+='<div style="overflow-x:auto"><table class="fert-tbl"><thead><tr><th style="text-align:left">Field</th><th style="text-align:left">Zone</th><th>Acres</th><th>Olsen P</th><th>K</th><th>pH</th><th>OM</th><th>Test</th><th>YG '+_escS(crop)+'</th><th>Target</th><th>P build</th><th style="text-align:left">History</th></tr></thead><tbody>';
+  fields.forEach(function(f){
+    var zs=fertZones(f);
+    zs.forEach(function(z,zi){
+      var tr=fertTestFor(f.id,z.key,'9999'); var t=tr?tr.t:null;
+      var zd=fertZoneData(f.id,z.key); var yg=fertYG(f.id,z.key,crop);
+      var mode=zd.optOut?(zd.outMode==='flat'?'flat':'maintain'):'build';
+      var hist=(S.soilTests||[]).filter(function(x){return x.fieldId===f.id&&(x.zone===z.key||(zi===0&&x.zone==='composite'));});
+      h+='<tr'+(zi===0?' class="ftop"':'')+'><td style="text-align:left">'+(zi===0?'<b>'+_escS(f.name)+'</b>':'')+'</td><td style="text-align:left">'+_escS(z.name)+'</td><td>'+_fmt0(z.acres,1)+'</td>'
+        +'<td>'+(t?_escS(t.P):'<span class="miss">—</span>')+'</td><td>'+(t?_escS(t.K):'<span class="miss">—</span>')+'</td><td>'+(t?_escS(t.pH||''):'')+'</td><td>'+(t?_escS(t.OM||''):'')+'</td>'
+        +'<td class="tsrc">'+(t?_escS(t.year)+(tr.src==='composite'?' C':tr.src==='average'?' avg':''):'')+'</td>'
+        +'<td><input class="fert-in fert-yg-in'+(isFinite(yg)?'':' empty')+'" data-fid="'+f.id+'" data-key="'+z.key+'" type="number" value="'+(isFinite(yg)?yg:'')+'" onchange="fertZoneSet(\''+f.id+'\',\''+z.key+'\',\'yg\',this.value,\''+_escS(crop)+'\')"></td>'
+        +'<td><input class="fert-in" type="number" value="'+_escS(fertTargetFor(f.id,z.key))+'" onchange="fertZoneSet(\''+f.id+'\',\''+z.key+'\',\'target\',this.value)"></td>'
+        +'<td><select class="fert-in wide" onchange="fertZoneSet(\''+f.id+'\',\''+z.key+'\',\'mode\',this.value)"><option value="build"'+(mode==='build'?' selected':'')+'>Build</option><option value="maintain"'+(mode==='maintain'?' selected':'')+'>Maintain</option><option value="flat"'+(mode==='flat'?' selected':'')+'>Flat lb</option></select></td>'
+        +'<td style="text-align:left;font-size:10.5px;color:var(--muted)">'+hist.sort(function(a,b){return _stYearNum(b)-_stYearNum(a);}).map(function(x){return '<span class="fert-hist" title="'+_escS(x.source||'')+(x.flag?' — needs review':'')+'">'+_escS(x.year)+(x.zone==='composite'?'C':'')+': '+_escS(x.P)+'/'+_escS(x.K)+(x.flag?'⚠':'')+' <a href="#" onclick="event.preventDefault();if(confirm(\'Delete this soil test?\'))fertDeleteTest(\''+x.id+'\')">✕</a></span>';}).join(' ')+'</td></tr>';
+    });
+  });
+  h+='</tbody></table></div>';
+  if(!fields.length) h+='<div class="fert-empty">This grower has no fields.</div>';
+  return h;
+}
+
+// ═══ SETTINGS ═══
+function fertSetSetting(path,val){
+  var st=fertSettings(); var ks=path.split('.'); var o=st;
+  for(var i=0;i<ks.length-1;i++){ o=o[ks[i]]=o[ks[i]]||{}; }
+  o[ks[ks.length-1]]=val; save(); renderFertility();
+}
+function fertAddEqCrop(){
+  var c=prompt('Add a phosphorus equation for which crop?\n\n'+CROPS.join(', '),'Corn'); if(!c) return;
+  var st=fertSettings(); if(st.pEq[c]){ alert('That crop already has an equation.'); return; }
+  st.pEq[c]={a:'',b:'',psf:1,remThresh:25,removal:''}; save(); renderFertility();
+}
+function fertDelEqCrop(c){ if(!confirm('Remove the '+c+' phosphorus equation?')) return; delete fertSettings().pEq[c]; save(); renderFertility(); }
+function fertKRow(i,k,v){ var t=fertSettings().kEq.table; if(i==='add'){ t.push({max:'',k2o:''}); } else if(k==='del'){ t.splice(i,1); } else t[i][k]=v; save(); renderFertility(); }
+function _fertSettingsHTML(){
+  var st=fertSettings(); var h='';
+  h+='<div class="fert-grid2"><div class="fert-card"><div class="fert-ch">Phosphorus — VRT Olsen (per crop)</div>'
+    +'<div class="eqn">Suff = max(0, (a − b × OlsenP) × YG × PSF)<br>Build = max(0, (Target − OlsenP) × lb/ppm ÷ build years)<br>Removal = YG × lb P₂O₅/bu (only when OlsenP ≤ limit)</div>'
+    +'<table class="br-tbl"><thead><tr><th>Crop</th><th>a</th><th>b</th><th>PSF</th><th>Removal<br>lb P₂O₅/bu</th><th>Removal if<br>Olsen ≤</th><th></th></tr></thead><tbody>';
+  Object.keys(st.pEq).sort().forEach(function(c){
+    var e=st.pEq[c]; var inp=function(k,step){ return '<td><input class="fert-in" type="number" step="'+step+'" value="'+_escS(e[k])+'" onchange="fertSetSetting(\'pEq.'+c+'.'+k+'\',this.value)"></td>'; };
+    h+='<tr><td><b>'+_escS(c)+'</b></td>'+inp('a','0.01')+inp('b','0.01')+inp('psf','0.05')+inp('removal','0.01')+inp('remThresh','1')+'<td><button class="btn btn-xs btn-gh" onclick="fertDelEqCrop(\''+_escS(c)+'\')">✕</button></td></tr>';
+  });
+  h+='</tbody></table><button class="btn btn-xs btn-og" style="margin-top:6px" onclick="fertAddEqCrop()">＋ Crop equation</button>'
+    +'<div class="fert-note">A zone whose crop has no equation here shows "no P equation" in the plan instead of a rate.</div>';
+  h+='<div class="fert-ch" style="margin-top:14px">Build</div><div class="fert-row">'
+    +'<label class="fl2">lb P₂O₅ per ppm<input class="fc fert-num" type="number" value="'+_escS(st.build.lbppm)+'" onchange="fertSetSetting(\'build.lbppm\',this.value)"></label>'
+    +'<label class="fl2">Build over (years)<input class="fc fert-num" type="number" value="'+_escS(st.build.years)+'" onchange="fertSetSetting(\'build.years\',this.value)"></label>'
+    +'<label class="fert-chk" style="align-self:flex-end"><input type="checkbox"'+(st.build.eachYear?' checked':'')+' onchange="fertSetSetting(\'build.eachYear\',this.checked)"> Build every crop year in a multi-year plan</label></div>';
+  h+='<div class="fert-ch" style="margin-top:14px">Target Olsen P by zone (default — change per zone on the Zones tab)</div><div class="fert-row">';
+  for(var i=1;i<=12;i++) h+='<label class="fl2">Z'+i+'<input class="fc fert-num" type="number" value="'+_escS(st.targets[String(i)]!==undefined?st.targets[String(i)]:'')+'" placeholder="'+_escS(st.defaultTarget)+'" onchange="fertSetSetting(\'targets.'+i+'\',this.value)"></label>';
+  h+='<label class="fl2">Other / whole field<input class="fc fert-num" type="number" value="'+_escS(st.defaultTarget)+'" onchange="fertSetSetting(\'defaultTarget\',this.value)"></label></div></div>';
+  h+='<div class="fert-card"><div class="fert-ch">Potassium — '+_escS(st.kEq.name||'soil test table')+'</div>'
+    +'<div class="fert-note" style="margin-top:0">Soil K (ppm) looked up in the table → lb K₂O/ac. Each row covers soil K above the row before, up to and including "K ≤". Not tied to yield goal. Soil K of 0 or blank = no test.</div>'
+    +'<table class="br-tbl"><thead><tr><th>Soil K ≤ ppm</th><th>lb K₂O/ac</th><th>= lb 0-0-60</th><th></th></tr></thead><tbody>';
+  st.kEq.table.forEach(function(r,i){
+    h+='<tr><td><input class="fert-in" type="number" value="'+_escS(r.max)+'" onchange="fertKRow('+i+',\'max\',this.value)"></td><td><input class="fert-in" type="number" value="'+_escS(r.k2o)+'" onchange="fertKRow('+i+',\'k2o\',this.value)"></td><td style="color:var(--muted)">'+_fmt0((_fn(r.k2o)||0)/0.6)+'</td><td><button class="btn btn-xs btn-gh" onclick="fertKRow('+i+',\'del\')">✕</button></td></tr>';
+  });
+  h+='<tr><td style="color:var(--muted)">above last</td><td><input class="fert-in" type="number" value="'+_escS(st.kEq.above)+'" onchange="fertSetSetting(\'kEq.above\',this.value)"></td><td style="color:var(--muted)">'+_fmt0((_fn(st.kEq.above)||0)/0.6)+'</td><td><button class="btn btn-xs btn-og" onclick="fertKRow(\'add\')">＋ row</button></td></tr></tbody></table>'
+    +'<label class="fert-chk" style="margin-top:10px"><input type="checkbox"'+(st.kCreditFromP?' checked':'')+' onchange="fertSetSetting(\'kCreditFromP\',this.checked)"> Credit K₂O delivered by the P product against the K need</label>'
+    +'<div class="fert-ch" style="margin-top:14px">Products</div><div class="fert-note" style="margin-top:0">Plans use products from the Products library. A product needs an N-P-K-S-Zn analysis before it can be used, and its library price ($/ton) is used for cost. Make a phos blend or nitro blend a library product with its own analysis and price.</div>'
+    +'</div></div>';
+  return h;
 }
 
 function getFieldCrop(fid,season){
@@ -10007,6 +10999,7 @@ function saveProduct(){
   const idx=S.products.findIndex(x=>x.id===id);
   if(idx>=0)S.products[idx]=p; else S.products.push(p);
   save(); closeM('product'); renderProducts();
+  try{ fertAfterProductSave(); }catch(e){}
 }
 function deleteProd(id){ if(!confirm('Delete product?'))return; S.products=S.products.filter(x=>x.id!==id); save(); renderProducts(); }
 
@@ -10789,8 +11782,8 @@ function exportPlan(){ const season=S.curSeason; const rows=[['Grower','Farm','F
 // ════════════════════════════════════════
 //  NAVIGATION
 // ════════════════════════════════════════
-function setTab(tab){ if(tab!=='map'&&activeTool) cancelTool(true); document.querySelectorAll('.tn').forEach(b=>b.classList.remove('on')); const tn=document.getElementById('tn-'+tab); if(tn) tn.classList.add('on'); const vmap={plan:'plan',map:'map',rx:'rx',programs:'programs',products:'products',reports:'reports',grower:'grower',import:'import'}; const v=vmap[tab]||tab; const tel=document.querySelector(`[data-view="${v}"]`); setView(v,tel); if(tab==='programs') renderPrograms(); if(tab==='products') renderProducts(); if(tab==='rx') renderRx(); if(tab==='reports'){ generateReport(); } if(tab==='map'){ setTimeout(()=>{ if(map) map.invalidateSize(); },120); } }
-function setView(name, tabEl){ document.querySelectorAll('.view,.view-map').forEach(v=>v.classList.remove('on')); document.querySelectorAll('.mtab').forEach(t=>t.classList.remove('on')); const v=document.getElementById('view-'+name); if(v) v.classList.add('on'); if(tabEl) tabEl.classList.add('on'); if(name==='map') setTimeout(()=>{ if(map) map.invalidateSize(); },120); }
+function setTab(tab){ if(tab!=='map'&&activeTool) cancelTool(true); document.querySelectorAll('.tn').forEach(b=>b.classList.remove('on')); const tn=document.getElementById('tn-'+tab); if(tn) tn.classList.add('on'); const vmap={plan:'plan',map:'map',rx:'rx',programs:'programs',products:'products',reports:'reports',grower:'grower',import:'import',fertility:'fertility'}; const v=vmap[tab]||tab; const tel=document.querySelector(`[data-view="${v}"]`); setView(v,tel); if(tab==='programs') renderPrograms(); if(tab==='products') renderProducts(); if(tab==='rx') renderRx(); if(tab==='reports'){ generateReport(); } if(tab==='map'){ setTimeout(()=>{ if(map) map.invalidateSize(); },120); } }
+function setView(name, tabEl){ document.querySelectorAll('.view,.view-map').forEach(v=>v.classList.remove('on')); document.querySelectorAll('.mtab').forEach(t=>t.classList.remove('on')); const v=document.getElementById('view-'+name); if(v) v.classList.add('on'); if(tabEl) tabEl.classList.add('on'); if(name==='fertility'){ try{ renderFertility(); }catch(e){ console.error(e); } } if(name==='map') setTimeout(()=>{ if(map) map.invalidateSize(); },120); }
 function openM(id){ document.getElementById('ov-'+id).classList.add('open'); }
 function closeM(id){ document.getElementById('ov-'+id).classList.remove('open'); }
 document.querySelectorAll('.ov').forEach(ov=>ov.addEventListener('click',e=>{ if(e.target===ov) ov.classList.remove('open'); }));
@@ -12362,7 +13355,7 @@ function openGrowerDetail(gid){
   const g=S.growers.find(x=>x.id===gid); if(!g)return;
   // Navigate to grower view
   document.querySelectorAll('.tn').forEach(b=>b.classList.remove('on'));
-  const vmap={plan:'plan',map:'map',rx:'rx',programs:'programs',products:'products',reports:'reports',grower:'grower',import:'import'};
+  const vmap={plan:'plan',map:'map',rx:'rx',programs:'programs',products:'products',reports:'reports',grower:'grower',import:'import',fertility:'fertility'};
   setView('grower',document.querySelector('[data-view="grower"]'));
   renderGrowerDetail(gid);
 }
